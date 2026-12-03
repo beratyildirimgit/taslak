@@ -1,0 +1,1337 @@
+<!doctype html>
+<html lang="tr" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Villa Atroa · İznik Gölü kıyısında üç ev</title>
+<meta name="description" content="Gölyaka'da, İznik Gölü kıyısında şömineli üç ev: Çınar, Manolya ve Söğüt Gölevi. Yazın havuz, açık havada jakuzi, bahçeden göle inen merdiven.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c2414">
+<meta name="page-kind" content="place">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Villa Atroa · İznik Gölü kıyısında üç ev">
+<meta property="og:description" content="Şömineli üç göl evi, havuz ve jakuzi. Gölyaka, Orhangazi / Bursa.">
+<link rel="icon" type="image/png" href="g/favicon.png">
+<link rel="apple-touch-icon" href="g/apple-touch-icon.png">
+<meta property="og:image" content="https://beratyildirimgit.github.io/taslak/villa-atroa-ddf3/g/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" href="f/gilda-display-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="f/hanken-grotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" imagesrcset="g/kapak-tel-608.webp 608w" imagesizes="100vw" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" imagesrcset="g/kapak-masa-960.webp 960w, g/kapak-masa-1440.webp 1440w, g/kapak-masa-1920.webp 1920w" imagesizes="100vw" media="(min-width: 900px)" fetchpriority="high">
+<style>/* Villa Atroa taslağı. Renkler logodan (zeytin yeşili, pirinç, fildişi) ve gölden; fontlar kendi sunucumuzdan. */
+@font-face { font-family: "Gilda Display"; src: url(f/gilda-display-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url(f/hanken-grotesk-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url(f/hanken-grotesk-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url(f/hanken-grotesk-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+
+:root {
+  --zemin: #f1ece1;
+  --panel: #e6dfcf;
+  --kart: #faf7f0;
+  --murekkep: #1d2517;
+  --soluk: #565c4b;
+  --cizgi: #cfc5ae;
+  --zeytin: #3d4b22;
+  --zeytin-2: #4d5d2c;
+  --gece: #1c2414;
+  --gece-2: #252e1b;
+  --pirinc: #9c7a42;
+  --pirinc-acik: #d4b77f;
+  --pirinc-yazi: #72572a;
+  --gol: #8fb0a7;
+  --gol-koyu: #4f7a72;
+  --f-baslik: "Gilda Display", Georgia, serif;
+  --f-metin: "Hanken Grotesk", system-ui, sans-serif;
+  --kenar: clamp(20px, 5vw, 64px);
+  --genis: 1320px;
+  --ust-h: 72px;
+  --taslak-h: 30px;
+  --yumusak: cubic-bezier(.2, .7, .2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: var(--zemin); color: var(--murekkep); font: 400 17px/1.6 var(--f-metin); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: clip; }
+img, svg, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--f-baslik); font-weight: 400; line-height: 1.05; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+figure, blockquote { margin: 0; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.sayi { font-variant-numeric: lining-nums tabular-nums; }
+.sar { width: 100%; max-width: calc(var(--genis) + 2 * var(--kenar)); margin-inline: auto; padding-inline: var(--kenar); }
+:focus-visible { outline: 2px solid var(--pirinc); outline-offset: 3px; border-radius: 2px; }
+
+.atla { position: fixed; left: 12px; top: -60px; z-index: 100; background: var(--murekkep); color: var(--zemin); padding: 12px 16px; text-decoration: none; }
+.atla:focus { top: 12px; }
+
+/* taslak şeridi */
+.taslak { position: absolute; inset: 0 0 auto; z-index: 31; height: var(--taslak-h); display: grid; place-items: center; font-size: 12.5px; letter-spacing: .02em; color: rgba(250, 247, 240, .86); background: rgba(16, 21, 11, .74); text-align: center; padding-inline: 12px; }
+
+/* düğmeler */
+.dugme { display: inline-flex; align-items: center; justify-content: center; gap: 10px; white-space: nowrap; min-height: 52px; padding: 0 26px; border-radius: 999px; background: var(--zeytin); color: var(--kart); font: 600 16px/1 var(--f-metin); letter-spacing: .01em; text-decoration: none; border: 1px solid var(--zeytin); transition: transform .25s var(--yumusak), background-color .25s, color .25s, border-color .25s; -webkit-tap-highlight-color: transparent; }
+.dugme svg { width: 20px; height: 20px; flex: none; }
+.dugme:hover { background: var(--zeytin-2); transform: translateY(-1px); }
+.dugme:active { transform: translateY(1px) scale(.985); }
+.dugme.ikincil { background: transparent; color: var(--zeytin); border-color: currentColor; }
+.dugme.ikincil:hover { background: rgba(61, 75, 34, .07); }
+.dugme.seffaf { color: var(--kart); border-color: rgba(250, 247, 240, .7); }
+.dugme.seffaf:hover { background: rgba(250, 247, 240, .12); }
+.dugme.kucuk { min-height: 44px; padding: 0 20px; font-size: 15px; }
+.metin-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--zeytin); text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 9px) / 100% 1px no-repeat; transition: background-size .35s var(--yumusak); }
+.metin-link:hover { background-size: 40% 1px; }
+
+.ust-yazi { font: 600 12.5px/1.3 var(--f-metin); letter-spacing: .2em; text-transform: uppercase; color: rgba(250, 247, 240, .9); }
+.ust-yazi.koyu { color: var(--pirinc-yazi); }
+
+/* üst menü */
+.ust { position: fixed; z-index: 30; left: 0; right: 0; top: var(--taslak-h); height: var(--ust-h); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding-inline: var(--kenar); color: var(--kart); transition: top .3s var(--yumusak), background-color .3s, color .3s, box-shadow .3s; }
+.ust::before { content: ""; position: absolute; inset: 0 0 -40px; z-index: -1; background: linear-gradient(rgba(14, 19, 9, .42), rgba(14, 19, 9, 0)); transition: opacity .3s; pointer-events: none; }
+.ust.kaydi { top: 0; background: rgba(241, 236, 225, .97); color: var(--murekkep); box-shadow: 0 1px 0 var(--cizgi); }
+.ust.kaydi::before { opacity: 0; }
+.marka { display: flex; align-items: center; justify-content: center; text-decoration: none; min-height: 48px; }
+.marka img { width: 48px; height: 48px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(250, 247, 240, .5); }
+.marka span { font: 400 22px/1 var(--f-baslik); letter-spacing: .01em; }
+.menu-masa { display: none; gap: 30px; }
+.menu-masa a { font-size: 15px; font-weight: 500; text-decoration: none; padding: 12px 0; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 8px) / 0 1px no-repeat; transition: background-size .3s var(--yumusak); }
+.menu-masa a:hover { background-size: 100% 1px; }
+.ust-eylem { display: none; }
+.ust:not(.kaydi) .ust-eylem { background: var(--kart); color: var(--zeytin); border-color: var(--kart); }
+.menu-dugme { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; min-width: 44px; padding: 0 4px; font-weight: 600; font-size: 15px; }
+.cizgiler { width: 22px; height: 10px; position: relative; border-top: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transition: transform .3s; }
+.menu-acik .cizgiler { border-color: transparent; }
+.menu-acik .cizgiler::before, .menu-acik .cizgiler::after { content: ""; position: absolute; left: 0; right: 0; top: 4px; border-top: 1.6px solid currentColor; }
+.menu-acik .cizgiler::before { transform: rotate(45deg); }
+.menu-acik .cizgiler::after { transform: rotate(-45deg); }
+.menu { position: fixed; inset: 0; z-index: 29; background: var(--gece); color: var(--kart); padding: calc(var(--ust-h) + 40px) var(--kenar) 40px; display: flex; flex-direction: column; gap: 32px; overflow-y: auto; }
+.menu[hidden] { display: none; }
+.menu nav { display: flex; flex-direction: column; }
+.menu nav a { font: 400 clamp(34px, 9vw, 44px)/1.25 var(--f-baslik); text-decoration: none; padding: 4px 0; border-bottom: 1px solid rgba(250, 247, 240, .12); }
+.menu .acik-dugme { background: var(--kart); color: var(--zeytin); border-color: var(--kart); align-self: stretch; }
+.menu-alt { font-size: 15px; color: rgba(250, 247, 240, .7); }
+.menu-alt a { display: inline-block; padding: 12px 0; }
+body.menu-acik .ust { top: 0; background: var(--gece); color: var(--kart); box-shadow: none; }
+body.menu-acik .ust::before { opacity: 0; }
+body.menu-acik { overflow: hidden; }
+
+/* kapak */
+.kapak { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; color: var(--kart); background: var(--gece); isolation: isolate; overflow: hidden; }
+.kapak-medya, .kapak-medya picture, .kapak-medya img, .kapak-video { position: absolute; inset: 0; width: 100%; height: 100%; }
+.kapak-medya { z-index: -1; }
+.kapak-medya img, .kapak-video { object-fit: cover; }
+.kapak-video { opacity: 0; transition: opacity 1.2s ease; }
+.kapak-video.oynuyor { opacity: 1; }
+.kapak-medya::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 19, 9, .3) 0%, rgba(14, 19, 9, 0) 26%, rgba(14, 19, 9, .18) 46%, rgba(14, 19, 9, .78) 78%, rgba(14, 19, 9, .86) 100%); }
+.kapak-ic { padding-bottom: 28px; }
+.kapak h1 { font-size: clamp(64px, 19vw, 200px); line-height: .92; letter-spacing: -0.02em; margin: 14px 0 18px; text-shadow: 0 2px 30px rgba(0, 0, 0, .18); }
+.kapak .satir { text-shadow: 0 1px 14px rgba(0, 0, 0, .45); font-size: clamp(18px, 4.6vw, 23px); line-height: 1.45; max-width: 26em; color: rgba(250, 247, 240, .94); }
+.eylem { display: flex; flex-direction: column; gap: 12px; margin-top: 28px; }
+.eylem .dugme:first-child { background: var(--kart); color: var(--zeytin); border-color: var(--kart); }
+.eylem .dugme:first-child:hover { background: #fff; }
+.kapak-alt { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: max(22px, env(safe-area-inset-bottom)); border-top: 1px solid rgba(250, 247, 240, .2); }
+.kapak-alt.sar { width: calc(100% - 2 * var(--kenar)); padding-inline: 0; max-width: var(--genis); }
+.puan { display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; min-height: 44px; text-decoration: none; font-size: 15px; color: rgba(250, 247, 240, .92); }
+.puan b { font-weight: 600; color: var(--kart); }
+.yildizlar { display: inline-flex; gap: 2px; color: var(--pirinc-acik); }
+.yildizlar svg { width: 15px; height: 15px; }
+.video-dugme { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(250, 247, 240, .5); display: grid; place-items: center; flex: none; transition: background-color .2s; }
+.video-dugme:hover { background: rgba(250, 247, 240, .14); }
+.video-dugme span { width: 10px; height: 12px; border-left: 3px solid currentColor; border-right: 3px solid currentColor; }
+.video-dugme.durdu span { width: 0; height: 0; border-style: solid; border-width: 7px 0 7px 11px; border-color: transparent transparent transparent currentColor; margin-left: 3px; }
+
+/* girişte bir kez beliren kapak */
+@keyframes yuksel { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+@keyframes beli { from { opacity: 0; } to { opacity: 1; } }
+.kapak-ic > *, .kapak-alt { animation: yuksel 1s var(--yumusak) both; }
+.kapak-ic > :nth-child(1) { animation-delay: .15s; }
+.kapak-ic > :nth-child(2) { animation-delay: .25s; }
+.kapak-ic > :nth-child(3) { animation-delay: .45s; }
+.kapak-ic > :nth-child(4) { animation-delay: .6s; }
+.kapak-alt { animation-name: beli; animation-delay: .9s; }
+.kapak-medya img { animation: yaklas 2.4s var(--yumusak) both; }
+@keyframes yaklas { from { transform: scale(1.06); } to { transform: none; } }
+
+/* bölüm başları */
+section { position: relative; }
+.giris, .evler, .galeri, .yorumlar, .konum { padding-block: clamp(72px, 11vw, 140px); }
+.bolum-bas { display: grid; gap: 16px; margin-bottom: clamp(36px, 6vw, 64px); max-width: 720px; }
+.bolum-bas h2, .skor h2, .rez h2, .konum h2 { font-size: clamp(40px, 9vw, 76px); }
+.bolum-bas p { font-size: clamp(17px, 2vw, 19px); color: var(--soluk); max-width: 34em; }
+
+/* giriş */
+.giris-ic { display: grid; gap: 48px; }
+.giris .ust-yazi { margin-bottom: 22px; }
+.beyan { font-size: clamp(32px, 7.4vw, 60px); line-height: 1.12; letter-spacing: -0.015em; }
+.giris-alt { margin-top: 24px; font-size: 18px; color: var(--soluk); max-width: 32em; }
+.olgular { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 22px; margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--cizgi); }
+.olgular li { display: grid; gap: 4px; align-content: start; }
+.olgular svg { width: 34px; height: 34px; fill: none; stroke: var(--pirinc); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 10px; }
+.olgular b { font: 400 21px/1.2 var(--f-baslik); }
+.olgular span { font-size: 15px; color: var(--soluk); line-height: 1.45; }
+.saatler { display: flex; gap: 28px; margin-top: 34px; font-size: 15px; color: var(--soluk); }
+.saatler b { color: var(--murekkep); font-weight: 600; margin-left: 4px; }
+.giris-foto { margin-inline: calc(-1 * var(--kenar)); overflow: hidden; }
+.giris-foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+
+/* evler */
+.evler { background: var(--panel); }
+.ev-liste { display: grid; gap: 64px; counter-reset: ev; }
+.ev { display: grid; align-content: start; }
+.ev-foto { position: relative; display: block; overflow: hidden; margin-bottom: 22px; }
+.ev-foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform .8s var(--yumusak); }
+.ev-foto:hover img { transform: scale(1.03); }
+.foto-sayi { position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; background: rgba(250, 247, 240, .92); color: var(--murekkep); font-size: 13.5px; font-weight: 600; }
+.foto-sayi svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.ev-no { font-size: 13px; letter-spacing: .18em; color: var(--pirinc-yazi); font-weight: 600; }
+.ev h3 { font-size: clamp(34px, 7vw, 44px); margin: 6px 0 6px; }
+.ev-olcu { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--zeytin); }
+.ev-ozellik { margin: 18px 0 14px; display: grid; gap: 0; }
+.ev-ozellik li { padding: 11px 0; border-top: 1px solid var(--cizgi); font-size: 16px; }
+.ev-ozellik li:last-child { border-bottom: 1px solid var(--cizgi); }
+
+/* gölde bir gün */
+.gun { background: var(--gece); color: var(--kart); padding-block: clamp(72px, 11vw, 120px); }
+.gun-bas { display: grid; gap: 12px; margin-bottom: 36px; }
+.gun-bas h2 { font-size: clamp(40px, 9vw, 76px); }
+.gun-bas p { color: rgba(250, 247, 240, .72); font-size: 18px; }
+.gun-sahne { display: grid; gap: 56px; }
+.gun-bolum { display: grid; gap: 22px; }
+.gun-foto { overflow: hidden; }
+.gun-foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.gun-saat { font-size: 13px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--pirinc-acik); display: flex; gap: 12px; }
+.gun-metin h3 { font-size: clamp(30px, 6.4vw, 40px); margin: 10px 0 10px; }
+.gun-metin > p { color: rgba(250, 247, 240, .8); max-width: 30em; }
+.gun-metin blockquote { margin-top: 18px; padding-left: 18px; border-left: 1px solid var(--pirinc-acik); }
+.gun-metin blockquote p { font: 400 19px/1.45 var(--f-baslik); color: var(--kart); }
+.gun-metin blockquote footer { margin-top: 8px; font-size: 13.5px; color: rgba(250, 247, 240, .6); }
+
+/* canlı mod: bölüm ekranda durur, fotoğraflar alttan yukarı açılır */
+.gun.canli { padding-block: 0; height: calc(100svh * var(--tut, 4)); }
+.gun.canli .gun-yapis { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; padding-top: calc(var(--ust-h) + 18px); padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
+.gun.canli .gun-bas { margin-bottom: 18px; grid-template-columns: 1fr; }
+.gun.canli .gun-bas h2 { font-size: clamp(34px, 6vw, 60px); }
+.gun.canli .gun-bas p { display: none; }
+.gun.canli .gun-sahne-kap { flex: 1; min-height: 0; }
+.gun.canli .gun-sahne { position: relative; height: 100%; display: block; }
+.gun.canli .gun-bolum { position: absolute; inset: 0; display: block; }
+.gun.canli .gun-foto { position: absolute; inset: 0; clip-path: inset(var(--c, 100%) 0 0 0); }
+.gun.canli .gun-bolum:first-child .gun-foto { clip-path: none; }
+.gun.canli .gun-foto img { height: 100%; aspect-ratio: auto; transform: scale(var(--z, 1)); transform-origin: 50% 100%; }
+.gun.canli .gun-foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 19, 9, 0) 40%, rgba(14, 19, 9, .78) 100%); }
+.gun.canli .gun-metin { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 20px 24px; opacity: 0; transform: translateY(12px); transition: opacity .45s, transform .45s var(--yumusak); pointer-events: none; }
+.gun.canli .gun-bolum.acik .gun-metin { opacity: 1; transform: none; }
+.gun.canli .gun-metin > p { font-size: 15.5px; line-height: 1.5; }
+.gun.canli .gun-metin blockquote { margin-top: 12px; }
+.gun.canli .gun-metin blockquote p { font-size: 17px; }
+.gun-cubuk { position: absolute; z-index: 2; top: 16px; left: 16px; right: 16px; display: flex; gap: 6px; }
+.gun-cubuk span { flex: 1; height: 2px; background: rgba(250, 247, 240, .3); overflow: hidden; }
+.gun-cubuk span::after { content: ""; display: block; height: 100%; background: var(--kart); transform: scaleX(var(--d, 0)); transform-origin: left; }
+
+/* galeri */
+.bolum-bas.yan { max-width: none; }
+.mozaik { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 44vw; grid-auto-flow: dense; gap: 6px; }
+.mozaik-oge { position: relative; overflow: hidden; display: block; background: var(--panel); }
+.mozaik-oge img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--yumusak); }
+.mozaik-oge:hover img { transform: scale(1.03); }
+.mozaik-oge.buyuk { grid-column: span 2; grid-row: span 2; }
+.mozaik-oge.genis { grid-column: span 2; }
+.mozaik-oge.uzun { grid-row: span 2; }
+
+/* yorumlar */
+.yorumlar { background: var(--kart); }
+.yorum-ic { display: grid; gap: 48px; }
+.skor h2 { font-size: clamp(36px, 8vw, 58px); max-width: 11em; }
+.skor-sayi { display: flex; align-items: center; gap: 18px; margin-top: 26px; }
+.skor-sayi > .sayi { font: 400 clamp(84px, 20vw, 128px)/.9 var(--f-baslik); color: var(--zeytin); }
+.yildizlar.buyuk svg { width: 24px; height: 24px; }
+.yildizlar.buyuk { color: var(--pirinc); }
+.skor-alt { margin-top: 6px; font-size: 14px; color: var(--soluk); }
+.dagilim { margin-top: 22px; display: grid; gap: 6px; max-width: 360px; }
+.dagilim li { display: grid; grid-template-columns: 64px 1fr 32px; align-items: center; gap: 12px; font-size: 13.5px; color: var(--soluk); }
+.dagilim .sayi { text-align: right; }
+.bar { height: 6px; background: var(--panel); border-radius: 3px; overflow: hidden; }
+.bar span { display: block; height: 100%; width: calc(var(--o) * 100%); background: var(--zeytin); border-radius: 3px; }
+.cip-bas { margin-top: 30px; font-size: 14px; color: var(--soluk); }
+.cipler { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.cipler li { display: inline-flex; align-items: center; gap: 10px; padding: 9px 14px; border: 1px solid var(--cizgi); border-radius: 999px; font-size: 14.5px; }
+.cipler .sayi { font-weight: 600; color: var(--zeytin); }
+.yorum-alan { min-width: 0; }
+.yorum-liste { display: flex; align-items: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(-1 * var(--kenar)); padding: 4px var(--kenar) 8px; scroll-padding-inline: var(--kenar); scrollbar-width: none; }
+.yorum-liste::-webkit-scrollbar { display: none; }
+.yorum { flex: 0 0 86%; scroll-snap-align: start; background: var(--zemin); border: 1px solid var(--cizgi); border-radius: 18px; padding: 24px 22px 18px; display: flex; flex-direction: column; gap: 14px; }
+.yorum-ust { display: flex; align-items: center; gap: 12px; }
+.bas-harf { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--zeytin); color: var(--kart); font: 400 20px/1 var(--f-baslik); flex: none; }
+.kim { display: grid; line-height: 1.3; }
+.kim b { font-weight: 600; font-size: 15.5px; }
+.kim span { font-size: 13.5px; color: var(--soluk); }
+.g-logo { width: 22px; height: 22px; margin-left: auto; flex: none; }
+.yorum .yildizlar { color: var(--pirinc); }
+.yorum .yildizlar svg { width: 16px; height: 16px; }
+.yorum blockquote .ilk { font: 400 20px/1.38 var(--f-baslik); }
+.yorum blockquote .devam { margin-top: 10px; font-size: 15.5px; line-height: 1.6; color: var(--soluk); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.yorum.acik blockquote .devam { -webkit-line-clamp: unset; display: block; }
+.devam-dugme { align-self: flex-start; min-height: 44px; font-size: 14.5px; font-weight: 600; color: var(--zeytin); text-decoration: underline; text-underline-offset: 4px; margin-top: auto; }
+.yorum-kontrol { display: flex; align-items: center; gap: 14px; margin-top: 16px; }
+.ok { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--cizgi); display: grid; place-items: center; transition: background-color .2s, transform .2s; }
+.ok:hover { background: var(--panel); }
+.ok:active { transform: scale(.95); }
+.ok svg, .isik-ok svg, .isik-kapat svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.yorum-sayac { font-size: 14px; color: var(--soluk); min-width: 48px; text-align: center; }
+.yorum-alan > .metin-link { margin-top: 10px; }
+
+/* rezervasyon */
+.rez { background: var(--zeytin); color: var(--kart); padding-block: clamp(64px, 10vw, 120px); }
+.rez-ic { display: grid; gap: 40px; }
+.rez-ic > * { min-width: 0; }
+.rez-foto { display: none; }
+.rez .not { margin-top: 16px; color: rgba(250, 247, 240, .82); max-width: 32em; }
+#rez-form { margin-top: 32px; display: grid; gap: 22px; }
+.ev-sec { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.ev-sec legend, .etiket, .tarihler label { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: rgba(250, 247, 240, .75); margin-bottom: 10px; padding: 0; }
+.ev-sec label { position: relative; }
+.ev-sec input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.ev-sec span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(250, 247, 240, .4); font-size: 15px; transition: background-color .2s, color .2s; }
+.ev-sec input:checked + span { background: var(--kart); color: var(--zeytin); border-color: var(--kart); font-weight: 600; }
+.ev-sec input:focus-visible + span { outline: 2px solid var(--pirinc-acik); outline-offset: 2px; }
+.tarihler { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.tarihler label { display: grid; gap: 10px; margin: 0; }
+.tarihler input { font: 500 16px var(--f-metin); color: var(--kart); background: rgba(250, 247, 240, .07); border: 1px solid rgba(250, 247, 240, .4); border-radius: 12px; min-height: 52px; padding: 0 12px; width: 100%; min-width: 0; color-scheme: dark; letter-spacing: 0; text-transform: none; }
+.kisi-satir { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid rgba(250, 247, 240, .2); border-bottom: 1px solid rgba(250, 247, 240, .2); }
+.kisi-satir .etiket { margin: 0; }
+.kisi { display: flex; align-items: center; gap: 8px; }
+.kisi button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(250, 247, 240, .45); font-size: 22px; line-height: 1; display: grid; place-items: center; }
+.kisi button:hover { background: rgba(250, 247, 240, .1); }
+.kisi-deger { min-width: 36px; text-align: center; font: 400 26px/1 var(--f-baslik); }
+.anahtar { position: relative; display: flex; align-items: center; gap: 14px; min-height: 44px; font-size: 16px; cursor: pointer; }
+.anahtar input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.anahtar-kutu { width: 46px; height: 28px; border-radius: 999px; background: rgba(250, 247, 240, .2); position: relative; flex: none; transition: background-color .2s; }
+.anahtar-kutu::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--kart); transition: transform .25s var(--yumusak); }
+.anahtar input:checked + .anahtar-kutu { background: var(--pirinc-acik); }
+.anahtar input:checked + .anahtar-kutu::after { transform: translateX(18px); }
+.anahtar input:focus-visible + .anahtar-kutu { outline: 2px solid var(--pirinc-acik); outline-offset: 3px; }
+.form-hata { color: #ffd9a8; font-size: 15px; }
+.gonder { background: var(--kart); color: var(--zeytin); border-color: var(--kart); width: 100%; min-height: 56px; font-size: 17px; }
+.gonder:hover { background: #fff; }
+.ya-da { font-size: 15px; color: rgba(250, 247, 240, .75); text-align: center; }
+.ya-da a { display: inline-block; padding: 12px 4px; color: var(--kart); font-weight: 600; }
+
+/* konum */
+.konum-ic { display: grid; gap: 44px; }
+.adres { display: inline-block; margin-top: 22px; font: 400 clamp(30px, 6.4vw, 44px)/1.15 var(--f-baslik); text-decoration: none; background: linear-gradient(var(--pirinc), var(--pirinc)) 0 100% / 100% 1px no-repeat; padding-bottom: 6px; }
+.sureler { margin-top: 30px; display: grid; max-width: 440px; }
+.sureler li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--cizgi); font-size: 16px; }
+.sureler li:last-child { border-bottom: 1px solid var(--cizgi); }
+.sureler b { font-weight: 600; }
+.yakin { margin-top: 22px; color: var(--soluk); max-width: 30em; font-size: 16px; }
+.konum-eylem { margin-top: 28px; }
+.harita { background: var(--panel); border-radius: 22px; padding: clamp(14px, 3vw, 28px); color: var(--gol-koyu); }
+.harita svg { width: 100%; height: auto; }
+.harita .gol { fill: var(--gol); }
+.harita .gol-desen { color: var(--kart); }
+.harita .gol-ad { font: italic 400 46px var(--f-baslik); fill: rgba(29, 37, 23, .55); letter-spacing: .04em; }
+.harita .yer circle { fill: var(--murekkep); }
+.harita .yer text { font: 600 34px var(--f-metin); fill: var(--murekkep); }
+.villa-isaret circle { fill: var(--zeytin); stroke: var(--kart); stroke-width: 3; }
+.villa-isaret .nabiz { fill: var(--zeytin); stroke: none; opacity: .35; transform-origin: center; transform-box: fill-box; animation: nabiz 2.8s ease-out infinite; }
+.villa-isaret text { font: 400 40px var(--f-baslik); fill: var(--murekkep); paint-order: stroke; stroke: var(--panel); stroke-width: 6px; }
+@keyframes nabiz { 0% { transform: scale(.8); opacity: .45; } 100% { transform: scale(3); opacity: 0; } }
+.harita-kaynak { margin-top: 8px; font-size: 12px; color: var(--soluk); text-align: right; }
+
+/* instagram */
+.sosyal { padding-block: 0 clamp(72px, 10vw, 120px); }
+.sosyal-ic { border-top: 1px solid var(--cizgi); padding-top: 44px; display: grid; gap: 22px; }
+.sosyal h2 { font-size: clamp(28px, 5.6vw, 40px); }
+.sosyal h2 a { color: var(--zeytin); text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.ig-kareler { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.ig-kareler a { display: block; overflow: hidden; }
+.ig-kareler img { width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform .6s var(--yumusak); }
+.ig-kareler a:hover img { transform: scale(1.03); }
+
+/* alt bilgi */
+.alt { background: var(--gece); color: rgba(250, 247, 240, .86); padding: 64px 0 calc(96px + env(safe-area-inset-bottom)); }
+.alt-ic { display: grid; gap: 36px; }
+.alt-marka img { width: 112px; height: 112px; border-radius: 50%; }
+.alt-marka p { margin-top: 18px; font: 400 24px/1.25 var(--f-baslik); color: var(--kart); }
+.alt-sutun h2 { font: 600 12.5px/1 var(--f-metin); letter-spacing: .2em; text-transform: uppercase; color: var(--pirinc-acik); margin-bottom: 10px; }
+.alt-sutun a { display: inline-block; padding: 9px 0; text-decoration: none; }
+.alt-sutun a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.alt .kaynak { margin-top: 44px; padding-top: 22px; border-top: 1px solid rgba(250, 247, 240, .14); font-size: 13px; color: rgba(250, 247, 240, .55); }
+
+/* telefonda sabit çubuk */
+.cubuk { position: fixed; z-index: 25; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(241, 236, 225, .96); box-shadow: 0 -1px 0 var(--cizgi); transform: translateY(110%); transition: transform .35s var(--yumusak); }
+.cubuk.acik { transform: none; }
+.cubuk .dugme { min-height: 50px; padding: 0 14px; }
+body.menu-acik .cubuk { transform: translateY(110%); }
+
+/* ışık kutusu */
+.isik { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(12, 16, 8, .96); color: var(--kart); overflow: hidden; }
+.isik[open] { display: grid; place-items: center; }
+.isik::backdrop { background: rgba(12, 16, 8, .9); }
+.isik-resim { max-width: 100vw; max-height: 86vh; max-height: 86dvh; width: auto; height: auto; object-fit: contain; user-select: none; }
+.isik-ust { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; padding: 10px 12px 10px 20px; }
+.isik-sayac { font-size: 14px; color: rgba(250, 247, 240, .75); }
+.isik-kapat, .isik-ok { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: rgba(250, 247, 240, .08); transition: background-color .2s; }
+.isik-kapat:hover, .isik-ok:hover { background: rgba(250, 247, 240, .18); }
+.isik-ok { position: absolute; bottom: max(18px, env(safe-area-inset-bottom)); }
+.isik-ok.onceki { left: calc(50% - 60px); }
+.isik-ok.sonraki { left: calc(50% + 12px); }
+
+/* tablet ve masaüstü */
+@media (min-width: 640px) {
+  .eylem { flex-direction: row; flex-wrap: wrap; }
+  .mozaik { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 30vw; }
+  .yorum { flex-basis: 380px; }
+}
+@media (min-width: 900px) {
+  :root { --ust-h: 84px; }
+  body { font-size: 18px; }
+  .menu-masa, .ust-eylem { display: flex; }
+  .ust-wa { display: none; }
+  .marka img { width: 64px; height: 64px; }
+  .menu-dugme { display: none; }
+  .cubuk { display: none; }
+  .kapak-ic { padding-bottom: 40px; }
+  .kapak h1 { margin: 18px 0 22px; }
+  .kapak-alt { padding-bottom: 30px; }
+  .giris-ic { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(48px, 7vw, 120px); align-items: center; }
+  .giris-foto { margin: 0; }
+  .giris-foto img { aspect-ratio: 4 / 5; max-height: 88vh; }
+  .ev-liste { grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 3vw, 44px); }
+  .gun-bolum { grid-template-columns: 1.4fr 1fr; align-items: end; gap: 48px; }
+  .gun-foto img { aspect-ratio: 3 / 2; }
+  .gun.canli .gun-yapis { padding-bottom: 28px; }
+  .gun.canli .gun-metin { right: auto; left: 28px; bottom: 28px; width: min(460px, 42%); padding: 28px 30px 26px; background: rgba(28, 36, 20, .9); }
+  .gun.canli .gun-foto::after { background: linear-gradient(180deg, rgba(14, 19, 9, 0) 55%, rgba(14, 19, 9, .45) 100%); }
+  .gun.canli .gun-bas { display: flex; align-items: baseline; justify-content: space-between; }
+  .gun.canli .gun-bas p { display: block; }
+  .gun-cubuk { top: 22px; left: 28px; right: auto; width: 240px; }
+  .bolum-bas.yan { display: flex; justify-content: space-between; align-items: end; gap: 40px; }
+  .mozaik { grid-template-columns: repeat(4, 1fr); grid-auto-rows: min(22vw, 300px); gap: 8px; }
+  .yorum-ic { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(48px, 6vw, 96px); align-items: start; }
+  .skor { position: sticky; top: 110px; }
+  .yorum-liste { margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; overflow: visible; }
+  .yorum { flex: none; }
+  .yorum-kontrol { display: none; }
+  .rez-ic { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 6vw, 96px); align-items: stretch; }
+  .rez-foto { display: block; overflow: hidden; border-radius: 4px; }
+  .rez-foto img { width: 100%; height: 100%; min-height: 560px; object-fit: cover; }
+  .konum-ic { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(48px, 6vw, 96px); align-items: center; }
+  .alt-ic { grid-template-columns: 2fr 1fr 1fr 1fr; }
+  .isik-resim { max-width: 88vw; }
+  .isik-ok { bottom: auto; top: 50%; transform: translateY(-50%); }
+  .isik-ok.onceki { left: 24px; }
+  .isik-ok.sonraki { left: auto; right: 24px; }
+}
+@media (min-width: 1200px) {
+  .eylem { margin-top: 34px; }
+}
+
+/* hareket azaltma ve ekran görüntüsü modu */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+.yakala *, .yakala *::before, .yakala *::after { animation: none !important; transition: none !important; }
+.yakala .ust { position: absolute; }
+.yakala .cubuk, .yakala .kapak-video, .yakala .video-dugme { display: none; }
+html.yakala { scroll-behavior: auto; }
+.yakala .skor { position: static; }
+
+
+/* ---- 2. tur: ortalı menü, kapak çubuğu, kaydırmalı şeritler, manzara bandı, galeri slaytı ---- */
+.ust-sol { display: flex; align-items: center; gap: 30px; min-width: 0; }
+.ust-sag { display: flex; align-items: center; justify-content: flex-end; gap: 28px; min-width: 0; }
+.ust-wa { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; text-decoration: none; }
+.ust-wa svg { width: 24px; height: 24px; }
+.kapak .slogan { margin-top: 10px; font: 400 clamp(17px, 4.2vw, 21px)/1.4 var(--f-baslik); color: var(--pirinc-acik); letter-spacing: .01em; text-shadow: 0 1px 12px rgba(0, 0, 0, .4); }
+.hizli { display: none; }
+
+/* ortak kaydırmalı şerit */
+.serit { position: relative; min-width: 0; }
+.serit-iz { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; overscroll-behavior-x: contain; }
+.serit-iz::-webkit-scrollbar { display: none; }
+.serit-kare { position: relative; flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; overflow: hidden; display: block; margin: 0; background: var(--panel); }
+.serit-kare img { width: 100%; height: 100%; object-fit: cover; }
+button.serit-kare img { transition: transform .8s var(--yumusak); }
+button.serit-kare:hover img { transform: scale(1.03); }
+.serit-kontrol { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.serit-noktalar { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; justify-content: center; }
+.serit-noktalar span { width: 6px; height: 6px; border-radius: 50%; background: var(--cizgi); transition: background-color .25s, transform .25s; }
+.serit-noktalar span.acik { background: var(--zeytin); transform: scale(1.35); }
+.ok[aria-disabled="true"] { opacity: .35; pointer-events: none; }
+
+/* giriş: konum ve dış görünüm slaytı */
+.giris-serit .serit-kare { aspect-ratio: 4 / 5; }
+.giris-serit .serit-kare picture { display: block; height: 100%; }
+.slayt-etiket { position: absolute; left: 14px; top: 14px; display: grid; gap: 2px; padding: 12px 16px 11px; background: rgba(28, 36, 20, .86); color: var(--kart); border-radius: 4px; max-width: calc(100% - 28px); }
+.slayt-etiket b { font: 400 22px/1.1 var(--f-baslik); }
+.slayt-etiket span { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--pirinc-acik); font-weight: 600; }
+
+/* evler: kart içi şerit */
+.ev-serit { margin-bottom: 22px; }
+.ev-serit .serit-kare { aspect-ratio: 4 / 3; }
+.ev-serit .serit-kontrol { margin-top: 10px; }
+.ev-serit .ok { width: 44px; height: 44px; }
+
+/* manzara bandı */
+.bant { position: relative; color: var(--kart); background: var(--gece); }
+.bant img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.bant::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 19, 9, 0) 45%, rgba(14, 19, 9, .7) 100%); pointer-events: none; }
+.bant-metin { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding-bottom: clamp(28px, 6vw, 72px); }
+.bant-metin h2 { margin-top: 12px; font-size: clamp(34px, 8.4vw, 84px); line-height: 1.04; max-width: 13em; text-shadow: 0 2px 24px rgba(0, 0, 0, .3); }
+
+/* ortalı bölüm başları */
+.bolum-bas.orta { margin-inline: auto; text-align: center; justify-items: center; }
+.bolum-bas.orta::after { content: ""; width: 56px; height: 1px; background: var(--pirinc); margin-top: 6px; }
+
+/* galeri slaytı */
+.slayt-sahne { position: relative; background: var(--gece); }
+.slayt .serit-kare { aspect-ratio: 4 / 5; background: var(--gece); }
+.slayt .serit-kare.dikey img { object-fit: contain; }
+.slayt-sahne .ok { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; background: rgba(250, 247, 240, .9); border-color: transparent; color: var(--murekkep); }
+.slayt-sahne .ok:hover { background: var(--kart); }
+.slayt-sahne .ok.onceki { left: 12px; }
+.slayt-sahne .ok.sonraki { right: 12px; }
+.serit-sayac { position: absolute; z-index: 2; right: 12px; bottom: 12px; padding: 6px 12px; border-radius: 999px; background: rgba(28, 36, 20, .8); color: var(--kart); font-size: 13.5px; letter-spacing: .06em; }
+.kucukler { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; padding-bottom: 4px; scrollbar-width: none; }
+.kucukler::-webkit-scrollbar { display: none; }
+.kucuk-resim { flex: none; width: 64px; height: 64px; overflow: hidden; border-radius: 4px; opacity: .55; outline: 2px solid transparent; outline-offset: 2px; transition: opacity .25s, outline-color .25s; }
+.kucuk-resim img { width: 100%; height: 100%; object-fit: cover; }
+.kucuk-resim:hover { opacity: .85; }
+.kucuk-resim.acik { opacity: 1; outline-color: var(--pirinc); }
+
+/* konum ve alt bilgi */
+.konum-eylem { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.alt-adres p:first-of-type { margin-bottom: 14px; line-height: 1.55; }
+.alt-dugme { background: transparent; color: var(--kart); border-color: rgba(250, 247, 240, .55); }
+.alt-dugme:hover { background: rgba(250, 247, 240, .1); }
+.alt-sutun a.alt-dugme { padding: 0 20px; display: inline-flex; }
+.alt-sutun a.alt-dugme:hover { text-decoration: none; }
+
+@media (min-width: 900px) {
+  .kapak .eylem { display: none; }
+  .kapak .slogan { margin-bottom: 8px; }
+  .kapak-alt { flex-wrap: wrap; gap: 18px 32px; }
+  .hizli { display: grid; grid-template-columns: 1.3fr 1fr 1fr .62fr auto; align-items: end; gap: 0; flex: 1 1 760px; max-width: 920px; margin-left: auto; background: rgba(250, 247, 240, .96); color: var(--murekkep); border-radius: 6px; padding: 8px 8px 8px 0; }
+  .hizli label { display: grid; gap: 2px; padding: 4px 18px; border-right: 1px solid var(--cizgi); font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--soluk); }
+  .hizli label:nth-child(4) { border-right: 0; }
+  .hizli select, .hizli input { font: 500 15.5px var(--f-metin); color: var(--murekkep); background: transparent; border: 0; padding: 4px 0; min-height: 36px; letter-spacing: 0; text-transform: none; width: 100%; min-width: 0; }
+  .hizli select:focus-visible, .hizli input:focus-visible { outline: 2px solid var(--pirinc); outline-offset: 2px; }
+  .hizli .dugme { min-height: 54px; border-radius: 4px; }
+  .giris-ic { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .giris-serit .serit-kare { aspect-ratio: 3 / 2; }
+  .slayt-etiket { left: 20px; top: 20px; padding: 14px 20px 13px; }
+  .slayt-etiket b { font-size: 26px; }
+  .ust-wa { display: none; }
+  .bant img { aspect-ratio: auto; height: min(88vh, 900px); }
+  .slayt .serit-kare { aspect-ratio: 16 / 9; max-height: 78vh; }
+  .slayt-sahne .ok.onceki { left: 20px; }
+  .slayt-sahne .ok.sonraki { right: 20px; }
+  .serit-sayac { right: 20px; bottom: 20px; }
+  .kucuk-resim { width: 84px; height: 64px; }
+  .kucukler { justify-content: center; }
+}
+</style>
+<script>if (/[?&]yakala=1/.test(location.search)) document.documentElement.classList.add("yakala");</script>
+</head>
+<body data-wa="905306622830">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<p class="taslak">Bu sayfa Villa Atroa için hazırlanmış bir taslaktır.</p>
+
+<header class="ust" id="ust">
+  <div class="ust-sol">
+    <nav class="menu-masa" aria-label="Ana menü"><a href="#evler">Evler</a><a href="#gun">Bir gün</a><a href="#galeri">Fotoğraflar</a></nav>
+    <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="menu"><span class="cizgiler" aria-hidden="true"></span><span class="menu-yazi">Menü</span></button>
+  </div>
+  <a class="marka" href="#icerik" aria-label="Villa Atroa, sayfa başı">
+    <img src="g/amblem-96.webp" srcset="g/amblem-96.webp 96w, g/amblem-192.webp 192w" sizes="64px" width="64" height="64" alt="">
+  </a>
+  <div class="ust-sag">
+    <nav class="menu-masa" aria-label="Diğer bölümler"><a href="#yorumlar">Yorumlar</a><a href="#konum">Konum</a></nav>
+    <a class="dugme kucuk ust-eylem" href="#rezervasyon">Müsaitlik sor</a>
+    <a class="ust-wa" href="https://wa.me/905306622830?text=Merhaba%2C%20Villa%20Atroa%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum." aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg></a>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobil menü">
+    <a href="#evler">Evler</a><a href="#gun">Bir gün</a><a href="#galeri">Fotoğraflar</a><a href="#yorumlar">Yorumlar</a><a href="#konum">Konum</a><a href="#rezervasyon">Rezervasyon</a>
+  </nav>
+  <a class="dugme acik-dugme" href="https://wa.me/905306622830?text=Merhaba%2C%20Villa%20Atroa%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>WhatsApp'tan yazın</a>
+  <p class="menu-alt">Gölyaka, Orhangazi · <a href="tel:+905306622830">0530 662 28 30</a></p>
+</div>
+
+<main id="icerik">
+  <section class="kapak" aria-label="Villa Atroa">
+    <div class="kapak-medya">
+      <picture>
+        <source media="(max-width: 899px)" srcset="g/kapak-tel-608.webp 608w" sizes="100vw">
+        <img src="g/kapak-masa-1920.webp" srcset="g/kapak-masa-960.webp 960w, g/kapak-masa-1440.webp 1440w, g/kapak-masa-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Havadan Gölyaka, göl kıyısındaki evler ve arkadaki dağlar" fetchpriority="high" decoding="async">
+      </picture>
+      <video class="kapak-video" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" data-tel="v/kapak-9x16.mp4" data-masa="v/kapak-16x9.mp4"></video>
+    </div>
+    <div class="kapak-ic sar">
+      <p class="ust-yazi">İznik Gölü · Gölyaka, Orhangazi</p>
+      <h1>Villa Atroa</h1>
+      <p class="satir">Muhteşem göl manzarası ayaklarınız altında.</p>
+      <p class="slogan">Şehirden uzak, huzura yakın.</p>
+      <p class="eylem">
+        <a class="dugme" href="https://wa.me/905306622830?text=Merhaba%2C%20Villa%20Atroa%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>Müsaitlik sor</a>
+        <a class="dugme ikincil seffaf" href="#evler">Evleri gör</a>
+      </p>
+    </div>
+    <div class="kapak-alt sar">
+      <a class="puan" href="https://search.google.com/local/reviews?placeid=ChIJr_c6jYZXyhQR5l_rOkK3oko" rel="noopener"><span class="yildizlar" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span><b class="sayi">4,6</b> · Google'da <span class="sayi">119</span> yorum</span></a>
+      <form class="hizli" id="hizli-form" novalidate aria-label="Hızlı müsaitlik sorusu">
+        <label>Ev<select name="ev"><option value="">Fark etmez</option><option>Çınar Gölevi</option><option>Manolya Gölevi</option><option>Söğüt Gölevi</option></select></label>
+        <label>Giriş<input type="date" name="giris"></label>
+        <label>Çıkış<input type="date" name="cikis"></label>
+        <label>Kişi<select name="kisi"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option></select></label>
+        <button class="dugme" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>Müsaitlik sor</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="giris" aria-labelledby="b-giris">
+    <div class="sar giris-ic">
+      <div class="giris-metin">
+        <p class="ust-yazi koyu">Göl kıyısındaki eviniz</p>
+        <h2 id="b-giris" class="beyan">Bahçeden göle merdivenle inilen, her birinde şömine yanan üç ev.</h2>
+        <p class="giris-alt">Gölyaka köyünde, İznik Gölü'ne sıfır. Günlük, haftalık ya da aylık kiralanır; patili dostlar da gelebilir.</p>
+        <ul class="olgular">
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 21c3 0 3-2 6.5-2S13 21 16 21s3-2 6.5-2 3.5 2 6.5 2M3 26c3 0 3-2 6.5-2S13 26 16 26s3-2 6.5-2 3.5 2 6.5 2M8 15V6h4v9M8 9h4M8 12h4"/></svg><b>Göle sıfır</b><span>Bahçeden göle inen merdiven</span></li>
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 28V10h22v18M5 10l11-6 11 6M10 28v-9h12v9M16 26c-2.2 0-3.3-1.6-3.3-3.2 0-2.3 2.3-3 2.3-5.3 1.9 1.1 4.3 3 4.3 5.3 0 1.6-1.1 3.2-3.3 3.2z"/></svg><b>Her evde şömine</b><span>Bahçede ateş çukuru ve gazebo</span></li>
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 20h24v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM8 20v-8a3 3 0 0 1 6 0M11 6c0 1.5-1 1.5-1 3M16 5c0 1.5-1 1.5-1 3M21 6c0 1.5-1 1.5-1 3"/></svg><b>Havuz ve jakuzi</b><span>Yazın havuz, Manolya Gölevi'nde sıcak jakuzi</span></li>
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27c-4 0-7-2.2-7-5.2 0-3 3.6-6.3 7-6.3s7 3.3 7 6.3c0 3-3 5.2-7 5.2zM9.5 13.5a2.5 3.2 0 1 0 0-.1M22.5 13.5a2.5 3.2 0 1 0 0-.1M13 8.5a2.4 3 0 1 0 0-.1M19 8.5a2.4 3 0 1 0 0-.1"/></svg><b>Evcil hayvan kabul</b><span>Bütün evlerde</span></li>
+        </ul>
+      </div>
+      <div class="serit giris-serit" data-serit>
+        <div class="serit-iz" tabindex="0" aria-label="Üç evin konumu ve dış görünümleri">          <figure class="serit-kare">
+            <picture>
+              <source media="(max-width: 899px)" srcset="g/konum-tel-720.webp 720w, g/konum-tel-864.webp 864w" sizes="100vw">
+              <img src="g/konum-masa-1920.webp" srcset="g/konum-masa-960.webp 960w, g/konum-masa-1440.webp 1440w, g/konum-masa-1920.webp 1920w" sizes="(min-width: 900px) 56vw, 100vw" width="1920" height="1080" alt="Havadan Söğüt, Çınar ve Manolya Gölevi; önlerinde bahçe ve göl kıyısı" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="slayt-etiket"><b>Üç ev, yan yana</b><span>Söğüt, Çınar ve Manolya Gölevi</span></figcaption>
+          </figure>          <figure class="serit-kare">
+            <picture>
+              <source media="(max-width: 899px)" srcset="g/gc-tel-720.webp 720w, g/gc-tel-864.webp 864w" sizes="100vw">
+              <img src="g/gc-masa-1920.webp" srcset="g/gc-masa-960.webp 960w, g/gc-masa-1440.webp 1440w, g/gc-masa-1920.webp 1920w" sizes="(min-width: 900px) 56vw, 100vw" width="1920" height="1080" alt="Çınar Gölevi, camekânlı kış bahçesi ve önündeki çimenlik bahçe" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="slayt-etiket"><b>Çınar Gölevi</b><span>8 kişilik</span></figcaption>
+          </figure>          <figure class="serit-kare">
+            <picture>
+              <source media="(max-width: 899px)" srcset="g/gm-tel-720.webp 720w, g/gm-tel-864.webp 864w" sizes="100vw">
+              <img src="g/gm-masa-1920.webp" srcset="g/gm-masa-960.webp 960w, g/gm-masa-1440.webp 1440w, g/gm-masa-1920.webp 1920w" sizes="(min-width: 900px) 56vw, 100vw" width="1920" height="1080" alt="Manolya Gölevi&#39;nin terası, jakuzi ve manolya ağacı" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="slayt-etiket"><b>Manolya Gölevi</b><span>2 kişilik</span></figcaption>
+          </figure>          <figure class="serit-kare">
+            <picture>
+              <source media="(max-width: 899px)" srcset="g/gs-tel-720.webp 720w, g/gs-tel-864.webp 864w" sizes="100vw">
+              <img src="g/gs-masa-1920.webp" srcset="g/gs-masa-960.webp 960w, g/gs-masa-1440.webp 1440w, g/gs-masa-1920.webp 1920w" sizes="(min-width: 900px) 56vw, 100vw" width="1920" height="1080" alt="Söğüt Gölevi ve önündeki havuz" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="slayt-etiket"><b>Söğüt Gölevi</b><span>4 kişilik</span></figcaption>
+          </figure>        </div>
+        <div class="serit-kontrol">
+          <button class="ok onceki" type="button" aria-label="Önceki görsel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span class="serit-noktalar" aria-hidden="true"></span>
+          <button class="ok sonraki" type="button" aria-label="Sonraki görsel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="evler" id="evler" aria-labelledby="b-evler">
+    <div class="sar">
+      <div class="bolum-bas orta">
+        <h2 id="b-evler">Üç ev, üç ayrı tatil</h2>
+        <p>İki kişilik bir kaçamaktan on beş kişilik bir aile buluşmasına kadar. Üçü de yan yana, göle bakıyor.</p>
+      </div>
+      <ol class="ev-liste">        <li class="ev" id="ev-cinar">
+          <div class="serit ev-serit" data-serit>
+            <div class="serit-iz" tabindex="0" aria-label="Çınar Gölevi fotoğrafları">              <button class="serit-kare" type="button" data-set="cinar" data-i="0" aria-label="Büyüt: Akşam ışıklarıyla Çınar Gölevi ve camekânlı kış bahçesi">
+                <img src="g/c1-1200.webp" srcset="g/c1-480.webp 480w, g/c1-820.webp 820w, g/c1-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="800" alt="Akşam ışıklarıyla Çınar Gölevi ve camekânlı kış bahçesi" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="1" aria-label="Büyüt: Havuz, gazebo ve arkada göl">
+                <img src="g/c2-1200.webp" srcset="g/c2-480.webp 480w, g/c2-820.webp 820w, g/c2-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="800" alt="Havuz, gazebo ve arkada göl" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="2" aria-label="Büyüt: Şemsiyeli bahçe ve Çınar Gölevi">
+                <img src="g/c3-1200.webp" srcset="g/c3-480.webp 480w, g/c3-820.webp 820w, g/c3-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="800" alt="Şemsiyeli bahçe ve Çınar Gölevi" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="3" aria-label="Büyüt: Şömineli oturma odası">
+                <img src="g/c4-1200.webp" srcset="g/c4-480.webp 480w, g/c4-820.webp 820w, g/c4-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="800" alt="Şömineli oturma odası" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="4" aria-label="Büyüt: Camekânlı kış bahçesi">
+                <img src="g/c5-1200.webp" srcset="g/c5-480.webp 480w, g/c5-820.webp 820w, g/c5-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="800" alt="Camekânlı kış bahçesi" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="5" aria-label="Büyüt: Yatak odası">
+                <img src="g/c6-1200.webp" srcset="g/c6-480.webp 480w, g/c6-820.webp 820w, g/c6-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="800" alt="Yatak odası" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="6" aria-label="Büyüt: Banyo">
+                <img src="g/c7-1200.webp" srcset="g/c7-480.webp 480w, g/c7-820.webp 820w, g/c7-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="826" alt="Banyo" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="7" aria-label="Büyüt: Balkondan bahçe ve göl">
+                <img src="g/c8-720.webp" srcset="g/c8-480.webp 480w, g/c8-720.webp 720w" sizes="(min-width: 900px) 31vw, 100vw" width="720" height="1280" alt="Balkondan bahçe ve göl" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="cinar" data-i="8" aria-label="Büyüt: Göle bakan camekânlı yemek alanı">
+                <img src="g/c9-1200.webp" srcset="g/c9-480.webp 480w, g/c9-820.webp 820w, g/c9-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="1200" alt="Göle bakan camekânlı yemek alanı" loading="lazy" decoding="async">
+              </button>            </div>
+            <div class="serit-kontrol">
+              <button class="ok onceki" type="button" aria-label="Çınar Gölevi: önceki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <span class="serit-noktalar" aria-hidden="true"></span>
+              <button class="ok sonraki" type="button" aria-label="Çınar Gölevi: sonraki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <p class="ev-no sayi" aria-hidden="true">01</p>
+          <h3>Çınar Gölevi</h3>
+          <p class="ev-olcu">8 kişilik · 4 oda</p>
+          <ul class="ev-ozellik"><li>Üç ebeveyn banyolu oda</li><li>Büyük şömine, geniş yemek masası</li><li>Yaz sezonunda size özel havuz</li><li>Camekânlı kış bahçesi</li>          </ul>
+        </li>        <li class="ev" id="ev-manolya">
+          <div class="serit ev-serit" data-serit>
+            <div class="serit-iz" tabindex="0" aria-label="Manolya Gölevi fotoğrafları">              <button class="serit-kare" type="button" data-set="manolya" data-i="0" aria-label="Büyüt: Akşamüstü tuğla ev, teras ve jakuzi">
+                <img src="g/m1-1200.webp" srcset="g/m1-480.webp 480w, g/m1-820.webp 820w, g/m1-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="820" alt="Akşamüstü tuğla ev, teras ve jakuzi" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="1" aria-label="Büyüt: Çevrili bahçe ve ev">
+                <img src="g/m2-1200.webp" srcset="g/m2-480.webp 480w, g/m2-820.webp 820w, g/m2-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="820" alt="Çevrili bahçe ve ev" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="2" aria-label="Büyüt: Gazebo altında yemek masası">
+                <img src="g/m3-1200.webp" srcset="g/m3-480.webp 480w, g/m3-820.webp 820w, g/m3-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="820" alt="Gazebo altında yemek masası" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="3" aria-label="Büyüt: Jakuzili ahşap teras">
+                <img src="g/m4-1200.webp" srcset="g/m4-480.webp 480w, g/m4-820.webp 820w, g/m4-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="820" alt="Jakuzili ahşap teras" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="4" aria-label="Büyüt: Loft yatak, şömine ve oturma alanı">
+                <img src="g/m5-1200.webp" srcset="g/m5-480.webp 480w, g/m5-820.webp 820w, g/m5-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="820" alt="Loft yatak, şömine ve oturma alanı" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="5" aria-label="Büyüt: Gece ışıklarıyla açık havadaki jakuzi">
+                <img src="g/m6-1200.webp" srcset="g/m6-480.webp 480w, g/m6-820.webp 820w, g/m6-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="820" alt="Gece ışıklarıyla açık havadaki jakuzi" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="6" aria-label="Büyüt: Yatak">
+                <img src="g/m7-1200.webp" srcset="g/m7-480.webp 480w, g/m7-820.webp 820w, g/m7-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="608" alt="Yatak" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="7" aria-label="Büyüt: Duvardaki nişlerde testiler">
+                <img src="g/m8-1200.webp" srcset="g/m8-480.webp 480w, g/m8-820.webp 820w, g/m8-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="608" alt="Duvardaki nişlerde testiler" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="manolya" data-i="8" aria-label="Büyüt: Yanan şömine">
+                <img src="g/m9-1200.webp" srcset="g/m9-480.webp 480w, g/m9-820.webp 820w, g/m9-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="1200" alt="Yanan şömine" loading="lazy" decoding="async">
+              </button>            </div>
+            <div class="serit-kontrol">
+              <button class="ok onceki" type="button" aria-label="Manolya Gölevi: önceki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <span class="serit-noktalar" aria-hidden="true"></span>
+              <button class="ok sonraki" type="button" aria-label="Manolya Gölevi: sonraki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <p class="ev-no sayi" aria-hidden="true">02</p>
+          <h3>Manolya Gölevi</h3>
+          <p class="ev-olcu">2 kişilik</p>
+          <ul class="ev-ozellik"><li>Açık havada sıcak jakuzi</li><li>Loft yatak ve şömine</li><li>Kendine ait çevrili bahçe</li><li>El örgüsü makrome salıncak</li>          </ul>
+        </li>        <li class="ev" id="ev-sogut">
+          <div class="serit ev-serit" data-serit>
+            <div class="serit-iz" tabindex="0" aria-label="Söğüt Gölevi fotoğrafları">              <button class="serit-kare" type="button" data-set="sogut" data-i="0" aria-label="Büyüt: Akşam ışıklarıyla Söğüt Gölevi ve bahçe">
+                <img src="g/s1-1200.webp" srcset="g/s1-480.webp 480w, g/s1-820.webp 820w, g/s1-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="800" alt="Akşam ışıklarıyla Söğüt Gölevi ve bahçe" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="1" aria-label="Büyüt: Havuz, gazebo ve göl">
+                <img src="g/s2-1200.webp" srcset="g/s2-480.webp 480w, g/s2-820.webp 820w, g/s2-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="608" alt="Havuz, gazebo ve göl" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="2" aria-label="Büyüt: Söğüt Gölevi&#39;nin kapalı terası">
+                <img src="g/s3-1200.webp" srcset="g/s3-480.webp 480w, g/s3-820.webp 820w, g/s3-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="608" alt="Söğüt Gölevi&#39;nin kapalı terası" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="3" aria-label="Büyüt: Kareli başlıklı yatak odası">
+                <img src="g/s4-1200.webp" srcset="g/s4-480.webp 480w, g/s4-820.webp 820w, g/s4-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="1200" alt="Kareli başlıklı yatak odası" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="4" aria-label="Büyüt: Ahşap mutfak ve yemek masası">
+                <img src="g/s5-1200.webp" srcset="g/s5-480.webp 480w, g/s5-820.webp 820w, g/s5-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="1200" alt="Ahşap mutfak ve yemek masası" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="5" aria-label="Büyüt: Modern şömine">
+                <img src="g/s6-1200.webp" srcset="g/s6-480.webp 480w, g/s6-820.webp 820w, g/s6-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="608" alt="Modern şömine" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="6" aria-label="Büyüt: Tablolu yatak odası">
+                <img src="g/s7-1200.webp" srcset="g/s7-480.webp 480w, g/s7-820.webp 820w, g/s7-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="1200" alt="Tablolu yatak odası" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="7" aria-label="Büyüt: Göle bakan barbekü köşesi">
+                <img src="g/s8-1200.webp" srcset="g/s8-480.webp 480w, g/s8-820.webp 820w, g/s8-1200.webp 1200w" sizes="(min-width: 900px) 31vw, 100vw" width="1200" height="608" alt="Göle bakan barbekü köşesi" loading="lazy" decoding="async">
+              </button>              <button class="serit-kare" type="button" data-set="sogut" data-i="8" aria-label="Büyüt: Salondan havuza açılan kapı">
+                <img src="g/s9-720.webp" srcset="g/s9-480.webp 480w, g/s9-720.webp 720w" sizes="(min-width: 900px) 31vw, 100vw" width="720" height="1280" alt="Salondan havuza açılan kapı" loading="lazy" decoding="async">
+              </button>            </div>
+            <div class="serit-kontrol">
+              <button class="ok onceki" type="button" aria-label="Söğüt Gölevi: önceki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <span class="serit-noktalar" aria-hidden="true"></span>
+              <button class="ok sonraki" type="button" aria-label="Söğüt Gölevi: sonraki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <p class="ev-no sayi" aria-hidden="true">03</p>
+          <h3>Söğüt Gölevi</h3>
+          <p class="ev-olcu">4 kişilik · 2 yatak odası</p>
+          <ul class="ev-ozellik"><li>İki ebeveyn banyolu yatak odası</li><li>Modern şömine</li><li>Tam donanımlı ahşap mutfak</li><li>Yazın Çınar ile birlikte 15 kişi</li>          </ul>
+        </li>      </ol>
+    </div>
+  </section>
+
+  <section class="bant" aria-labelledby="b-bant">
+    <picture>
+      <source media="(max-width: 899px)" srcset="g/bant-tel-600.webp 600w, g/bant-tel-768.webp 768w" sizes="100vw">
+      <img src="g/bant-masa-1440.webp" srcset="g/bant-masa-1080.webp 1080w, g/bant-masa-1440.webp 1440w" sizes="100vw" width="1440" height="960" alt="Çınar Gölevi'nin havuzu, saz gazebo ve arkada İznik Gölü" loading="lazy" decoding="async">
+    </picture>
+    <div class="sar bant-metin">
+      <p class="ust-yazi">Çınar Gölevi'nin bahçesi</p>
+      <h2 id="b-bant">Havuzun bittiği yerde göl başlıyor.</h2>
+    </div>
+  </section>
+
+  <section class="gun" id="gun" aria-labelledby="b-gun">
+    <div class="gun-yapis">
+      <div class="sar gun-bas">
+        <h2 id="b-gun">Gölde bir gün</h2>
+        <p>Sabahtan geceye, misafirlerin kendi cümleleriyle.</p>
+      </div>
+      <div class="sar gun-sahne-kap">
+        <ol class="gun-sahne">          <li class="gun-bolum">
+            <figure class="gun-foto">
+              <picture>
+                <source media="(max-width: 899px)" srcset="g/g1-tel-720.webp 720w" sizes="100vw">
+                <img src="g/g1-1440.webp" srcset="g/g1-800.webp 800w, g/g1-1440.webp 1440w" sizes="(min-width: 900px) 92vw, 100vw" width="1440" height="1440" alt="Taş kemerli pencere önünde iki koltuk, arkada göl" loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="gun-metin">
+              <p class="gun-saat"><span class="sayi">01</span> Sabah</p>
+              <h3>Pencerede göl, elde kahve</h3>
+              <p>Taş kemerli pencerenin önünde iki koltuk var. Perdeyi açınca karşınızda göl.</p>
+              <blockquote><p>“Göl kenarında uyanmak, sabah kahvemi su sesi eşliğinde yudumlamak tarifsizdi.”</p><footer>Google yorumu, Haziran 2025</footer></blockquote>
+            </div>
+          </li>          <li class="gun-bolum">
+            <figure class="gun-foto">
+              <picture>
+                <source media="(max-width: 899px)" srcset="g/g2-tel-720.webp 720w" sizes="100vw">
+                <img src="g/g2-masa-1920.webp" srcset="g/g2-masa-960.webp 960w, g/g2-masa-1440.webp 1440w, g/g2-masa-1920.webp 1920w" sizes="(min-width: 900px) 92vw, 100vw" width="1920" height="1080" alt="Şemsiyeli masa ve göl" loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="gun-metin">
+              <p class="gun-saat"><span class="sayi">02</span> Öğlen</p>
+              <h3>Havuzdan göle</h3>
+              <p>Yaz sezonunda havuz açık. Bahçenin ucundan göle merdivenle iniliyor.</p>
+              <blockquote><p>“Hem direk villanın önünden hem de çevredeki sahillerden göle girilebiliyor.”</p><footer>Burçin A., Temmuz 2025</footer></blockquote>
+            </div>
+          </li>          <li class="gun-bolum">
+            <figure class="gun-foto">
+              <picture>
+                <source media="(max-width: 899px)" srcset="g/g3-tel-720.webp 720w" sizes="100vw">
+                <img src="g/g3-masa-1440.webp" srcset="g/g3-masa-960.webp 960w, g/g3-masa-1440.webp 1440w" sizes="(min-width: 900px) 92vw, 100vw" width="1440" height="822" alt="Gölde gün batımı" loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="gun-metin">
+              <p class="gun-saat"><span class="sayi">03</span> Akşamüstü</p>
+              <h3>Gün batımı ve mangal</h3>
+              <p>Gazebonun altında uzun masa, yanında barbekü. Güneş karşı kıyıdaki dağların ardına iniyor.</p>
+              <blockquote><p>“Mangalınızı yakıp, İznik gölüne karşı yerken keyifli vakit geçirebilirsiniz.”</p><footer>Dilek K., Ağustos 2025</footer></blockquote>
+            </div>
+          </li>          <li class="gun-bolum">
+            <figure class="gun-foto">
+              <picture>
+                <source media="(max-width: 899px)" srcset="g/g4-tel-864.webp 864w" sizes="100vw">
+                <img src="g/g4-masa-1440.webp" srcset="g/g4-masa-960.webp 960w, g/g4-masa-1440.webp 1440w" sizes="(min-width: 900px) 92vw, 100vw" width="1440" height="984" alt="Gece ışıklarıyla jakuzi" loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="gun-metin">
+              <p class="gun-saat"><span class="sayi">04</span> Gece</p>
+              <h3>Şömine ya da jakuzi</h3>
+              <p>Üç evde de şömine var, bahçede ateş çukuru. Manolya Gölevi&#39;nin jakuzisi açık havada ve sıcak.</p>
+              <blockquote><p>“Şömine yakmak için fazlasıyla yeterli miktarda odun veriliyor.”</p><footer>Mehmet B., Nisan 2025</footer></blockquote>
+            </div>
+          </li>        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="galeri" id="galeri" aria-labelledby="b-galeri">
+    <div class="sar">
+      <div class="bolum-bas orta">
+        <h2 id="b-galeri">Fotoğraflar</h2>
+        <p>Bahçe, göl ve evler. Kaydırın; dokununca tam ekran açılır.</p>
+      </div>
+      <div class="serit slayt" data-serit data-donen>
+        <div class="slayt-sahne">
+          <div class="serit-iz" tabindex="0" aria-label="Fotoğraf galerisi">            <button class="serit-kare" type="button" data-set="galeri" data-i="0" aria-label="Tam ekran aç: Gece havadan evler, havuz ve göl kıyısı">
+              <img src="g/f1-1440.webp" srcset="g/f1-200.webp 200w, g/f1-800.webp 800w, g/f1-1440.webp 1440w" sizes="(min-width: 1360px) 1320px, 100vw" width="1440" height="1440" alt="Gece havadan evler, havuz ve göl kıyısı" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="1" aria-label="Tam ekran aç: Bahçe, gazebo ve göl">
+              <img src="g/f2-1440.webp" srcset="g/f2-200.webp 200w, g/f2-800.webp 800w, g/f2-1440.webp 1440w" sizes="(min-width: 1360px) 1320px, 100vw" width="1440" height="1440" alt="Bahçe, gazebo ve göl" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="2" aria-label="Tam ekran aç: Göl kıyısında şezlonglar">
+              <img src="g/f3-1256.webp" srcset="g/f3-200.webp 200w, g/f3-800.webp 800w, g/f3-1256.webp 1256w" sizes="(min-width: 1360px) 1320px, 100vw" width="1256" height="1256" alt="Göl kıyısında şezlonglar" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="3" aria-label="Tam ekran aç: Gazebodan göl manzarası">
+              <img src="g/f4-1440.webp" srcset="g/f4-200.webp 200w, g/f4-800.webp 800w, g/f4-1440.webp 1440w" sizes="(min-width: 1360px) 1320px, 100vw" width="1440" height="1440" alt="Gazebodan göl manzarası" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare dikey" type="button" data-set="galeri" data-i="4" aria-label="Tam ekran aç: Söğüt ağacı, gazebo ve havuz">
+              <img src="g/f5-1080.webp" srcset="g/f5-200.webp 200w, g/f5-720.webp 720w, g/f5-1080.webp 1080w" sizes="(min-width: 1360px) 1320px, 100vw" width="1080" height="1920" alt="Söğüt ağacı, gazebo ve havuz" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="5" aria-label="Tam ekran aç: Gazebo altında çiçekli masa ve göl">
+              <img src="g/f6-1600.webp" srcset="g/f6-200.webp 200w, g/f6-960.webp 960w, g/f6-1600.webp 1600w" sizes="(min-width: 1360px) 1320px, 100vw" width="1600" height="810" alt="Gazebo altında çiçekli masa ve göl" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare dikey" type="button" data-set="galeri" data-i="6" aria-label="Tam ekran aç: Söğüt dalları ve göl kıyısı">
+              <img src="g/f7-720.webp" srcset="g/f7-200.webp 200w, g/f7-720.webp 720w" sizes="(min-width: 1360px) 1320px, 100vw" width="720" height="1280" alt="Söğüt dalları ve göl kıyısı" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="7" aria-label="Tam ekran aç: Durgun göl ve karşı kıyıdaki dağlar">
+              <img src="g/f8-1600.webp" srcset="g/f8-200.webp 200w, g/f8-960.webp 960w, g/f8-1600.webp 1600w" sizes="(min-width: 1360px) 1320px, 100vw" width="1600" height="900" alt="Durgun göl ve karşı kıyıdaki dağlar" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare dikey" type="button" data-set="galeri" data-i="8" aria-label="Tam ekran aç: Bahçedeki mandalina ağacı">
+              <img src="g/f9-540.webp" srcset="g/f9-200.webp 200w, g/f9-540.webp 540w" sizes="(min-width: 1360px) 1320px, 100vw" width="540" height="960" alt="Bahçedeki mandalina ağacı" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare dikey" type="button" data-set="galeri" data-i="9" aria-label="Tam ekran aç: Bahçenin kedisi Sarı">
+              <img src="g/f10-540.webp" srcset="g/f10-200.webp 200w, g/f10-540.webp 540w" sizes="(min-width: 1360px) 1320px, 100vw" width="540" height="960" alt="Bahçenin kedisi Sarı" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="10" aria-label="Tam ekran aç: Gece girişteki Villa Atroa tabelası">
+              <img src="g/f11-1200.webp" srcset="g/f11-200.webp 200w, g/f11-800.webp 800w, g/f11-1200.webp 1200w" sizes="(min-width: 1360px) 1320px, 100vw" width="1200" height="1200" alt="Gece girişteki Villa Atroa tabelası" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="11" aria-label="Tam ekran aç: Söğüt ağacı ve gazebo">
+              <img src="g/f12-1440.webp" srcset="g/f12-200.webp 200w, g/f12-800.webp 800w, g/f12-1440.webp 1440w" sizes="(min-width: 1360px) 1320px, 100vw" width="1440" height="1440" alt="Söğüt ağacı ve gazebo" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="12" aria-label="Tam ekran aç: Zeytin ağaçları arasında yol">
+              <img src="g/f13-1440.webp" srcset="g/f13-200.webp 200w, g/f13-800.webp 800w, g/f13-1440.webp 1440w" sizes="(min-width: 1360px) 1320px, 100vw" width="1440" height="1440" alt="Zeytin ağaçları arasında yol" loading="lazy" decoding="async">
+            </button>            <button class="serit-kare" type="button" data-set="galeri" data-i="13" aria-label="Tam ekran aç: Göle bakan masa ve minderler">
+              <img src="g/f14-1440.webp" srcset="g/f14-200.webp 200w, g/f14-800.webp 800w, g/f14-1440.webp 1440w" sizes="(min-width: 1360px) 1320px, 100vw" width="1440" height="1440" alt="Göle bakan masa ve minderler" loading="lazy" decoding="async">
+            </button>          </div>
+          <button class="ok onceki" type="button" aria-label="Önceki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="ok sonraki" type="button" aria-label="Sonraki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <span class="serit-sayac sayi" aria-live="polite">01 / 14</span>
+        </div>
+        <div class="kucukler" aria-label="Küçük resimler">          <button class="kucuk-resim" type="button" data-git="0" aria-label="1. fotoğrafa git"><img src="g/f1-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="1" aria-label="2. fotoğrafa git"><img src="g/f2-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="2" aria-label="3. fotoğrafa git"><img src="g/f3-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="3" aria-label="4. fotoğrafa git"><img src="g/f4-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="4" aria-label="5. fotoğrafa git"><img src="g/f5-200.webp" width="200" height="356" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="5" aria-label="6. fotoğrafa git"><img src="g/f6-200.webp" width="200" height="101" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="6" aria-label="7. fotoğrafa git"><img src="g/f7-200.webp" width="200" height="356" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="7" aria-label="8. fotoğrafa git"><img src="g/f8-200.webp" width="200" height="112" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="8" aria-label="9. fotoğrafa git"><img src="g/f9-200.webp" width="200" height="356" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="9" aria-label="10. fotoğrafa git"><img src="g/f10-200.webp" width="200" height="356" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="10" aria-label="11. fotoğrafa git"><img src="g/f11-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="11" aria-label="12. fotoğrafa git"><img src="g/f12-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="12" aria-label="13. fotoğrafa git"><img src="g/f13-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>          <button class="kucuk-resim" type="button" data-git="13" aria-label="14. fotoğrafa git"><img src="g/f14-200.webp" width="200" height="200" alt="" loading="lazy" decoding="async"></button>        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="yorumlar" id="yorumlar" aria-labelledby="b-yorum">
+    <div class="sar yorum-ic">
+      <div class="skor">
+        <h2 id="b-yorum">119 yorum, 100'ü beş yıldız</h2>
+        <p class="skor-sayi"><span class="sayi">4,6</span><span class="yildizlar buyuk" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></p>
+        <p class="skor-alt">Google ortalaması</p>
+        <ul class="dagilim" aria-label="Yıldız dağılımı">          <li><span>5 yıldız</span><span class="bar" aria-hidden="true"><span style="--o: 0.840"></span></span><span class="sayi">100</span></li>          <li><span>4 yıldız</span><span class="bar" aria-hidden="true"><span style="--o: 0.067"></span></span><span class="sayi">8</span></li>          <li><span>3 yıldız</span><span class="bar" aria-hidden="true"><span style="--o: 0.025"></span></span><span class="sayi">3</span></li>          <li><span>2 yıldız</span><span class="bar" aria-hidden="true"><span style="--o: 0.017"></span></span><span class="sayi">2</span></li>          <li><span>1 yıldız</span><span class="bar" aria-hidden="true"><span style="--o: 0.050"></span></span><span class="sayi">6</span></li>        </ul>
+        <p class="cip-bas">Beş yıldızlı 80 yazılı yorumda en sık geçenler</p>
+        <ul class="cipler"><li>Temizlik <span class="sayi">37</span></li><li>Ev sahiplerinin ilgisi <span class="sayi">34</span></li><li>Göl ve manzara <span class="sayi">36</span></li><li>Sessizlik ve huzur <span class="sayi">20</span></li>        </ul>
+      </div>
+      <div class="yorum-alan">
+        <div class="yorum-liste" tabindex="0" aria-label="Seçilmiş yorumlar">          <figure class="yorum">
+            <div class="yorum-ust">
+              <span class="bas-harf" aria-hidden="true">S</span>
+              <span class="kim"><b>Sena G.</b><span>Nisan 2024</span></span>
+              <svg class="g-logo" viewBox="0 0 48 48" role="img" aria-label="Google yorumu"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+            </div>
+            <span class="yildizlar" aria-label="5 yıldız"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span>
+            <blockquote>
+              <p class="ilk">“Sessiz, sakin, huzurlu bir tatil arıyorsanız kesinlikle tercih etmelisiniz.</p>              <p class="devam">Göle sıfır, pırıl pırıl odalar, mükemmel ilgi ve alakayla kendinizi resmen evinizde gibi hissedebilirsiniz. İşletmecisi Nesrin hanımın güler yüzü, eşini Mert beyin ilgi alakası da cabası. Resmen dünyadan soyutlandığımızı hissettik. Teşekkürler Villa Atroa, yine geleceğiz. 🤍”</p>            </blockquote>            <button class="devam-dugme" type="button" aria-expanded="false">Devamını oku</button>          </figure>          <figure class="yorum">
+            <div class="yorum-ust">
+              <span class="bas-harf" aria-hidden="true">M</span>
+              <span class="kim"><b>Merve K.</b><span>Eylül 2025</span></span>
+              <svg class="g-logo" viewBox="0 0 48 48" role="img" aria-label="Google yorumu"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+            </div>
+            <span class="yildizlar" aria-label="5 yıldız"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span>
+            <blockquote>
+              <p class="ilk">“Villa Atroa, konforu ve doğallığı bir araya getiren muhteşem bir konaklama deneyimi sunuyor.</p>              <p class="devam">Villanın temizliği, dekorasyonu ve her ihtiyacı karşılayan donanımı çok iyiydi. Sessizlik, doğayla iç içe oluşu ve samimi ev sahipliği bizi çok memnun etti. Tatilde aradığımız huzuru burada bulduk. Kesinlikte tekrar gelmek isteyeceğim bir yer 🤗🙏”</p>            </blockquote>            <button class="devam-dugme" type="button" aria-expanded="false">Devamını oku</button>          </figure>          <figure class="yorum">
+            <div class="yorum-ust">
+              <span class="bas-harf" aria-hidden="true">M</span>
+              <span class="kim"><b>Murat T.</b><span>Mayıs 2024</span></span>
+              <svg class="g-logo" viewBox="0 0 48 48" role="img" aria-label="Google yorumu"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+            </div>
+            <span class="yildizlar" aria-label="5 yıldız"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span>
+            <blockquote>
+              <p class="ilk">“Kendime aitmiş gibi hissettiğim loft tasarıma sahip iki kişilik evde kaldım.</p>              <p class="devam">Konumu, korunması ve size özel oluşu mükemmeldi. Ev sahipleri geç saatte bile olsa telefonun ucundalar. Herkomuda yardımcı oldular ve çok nazikler. Günümüz şartlarında fiyat-performans olarak bence mantıklı bir tercihti. Gönül rahatlığıyla Villa Altroayı tercih edebilirisiniz”</p>            </blockquote>            <button class="devam-dugme" type="button" aria-expanded="false">Devamını oku</button>          </figure>          <figure class="yorum">
+            <div class="yorum-ust">
+              <span class="bas-harf" aria-hidden="true">B</span>
+              <span class="kim"><b>Bilge U.</b><span>Kasım 2024</span></span>
+              <svg class="g-logo" viewBox="0 0 48 48" role="img" aria-label="Google yorumu"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+            </div>
+            <span class="yildizlar" aria-label="5 yıldız"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span>
+            <blockquote>
+              <p class="ilk">“Nesrin hanım ve eşi çok iyi bir ev sahibiydi.</p>              <p class="devam">Her türlü ihtiyacımızda hemen yanımızdaydılar. Evde ihtiyacınız olabilecek her şey mevcuttu. Çok keyifli vakit geçirdik. Evde 8 öğretmen arkadaş kaldık. Eve girdiğimizde bize özel hazırlanmış bir masayla karşılaştık. Çok ince bir davranıştı. Bizleri çok mutlu ettiler. Her şey için çok teşekkür ederiz.”</p>            </blockquote>            <button class="devam-dugme" type="button" aria-expanded="false">Devamını oku</button>          </figure>          <figure class="yorum" lang="en">
+            <div class="yorum-ust">
+              <span class="bas-harf" aria-hidden="true">K</span>
+              <span class="kim"><b>Kati M.</b><span>Haziran 2025</span></span>
+              <svg class="g-logo" viewBox="0 0 48 48" role="img" aria-label="Google yorumu"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+            </div>
+            <span class="yildizlar" aria-label="5 yıldız"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span>
+            <blockquote>
+              <p class="ilk">“The Villa was spotless.</p>              <p class="devam">Mert, the owner met us and gave a quick tour. Modern appliances, spacious with a great view of the Lake. Perfect, quiet vacation spot. Very private. Be forewarned, we went to a nearby restaurant and they charged us $75 just for a fish. No sides nothing. You are certain to enjoy Villa Atroa.”</p>            </blockquote>            <button class="devam-dugme" type="button" aria-expanded="false">Devamını oku</button>          </figure>          <figure class="yorum">
+            <div class="yorum-ust">
+              <span class="bas-harf" aria-hidden="true">H</span>
+              <span class="kim"><b>Hüseyin Ç.</b><span>Ekim 2024</span></span>
+              <svg class="g-logo" viewBox="0 0 48 48" role="img" aria-label="Google yorumu"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+            </div>
+            <span class="yildizlar" aria-label="5 yıldız"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span>
+            <blockquote>
+              <p class="ilk">“Çok keyifli bir hafta sonu geçirdik.</p>              <p class="devam">Kalabalık gruplar için uygun. Biz 14 kişi konakladık. Herkese yetecek kadar mutfak eşyası mevcut. Odalar temiz ve konforlu. Ev içinde Sigara içilmemesi doğru karar. Konumu güzel göle sıfır, havuzu kullanmadık ama bence yeterli. Ev sahipleri çok ilgili ve nazikler. Sağolsunlar bizi çok iyi ağırlar. Nesrin hanım ve Mert beye teşekkürler. Tekrar görüşmek üzer…”</p>            </blockquote>            <button class="devam-dugme" type="button" aria-expanded="false">Devamını oku</button>          </figure>        </div>
+        <div class="yorum-kontrol">
+          <button class="ok onceki" type="button" aria-label="Önceki yorum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span class="yorum-sayac sayi" aria-live="polite">1 / 6</span>
+          <button class="ok sonraki" type="button" aria-label="Sonraki yorum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <a class="metin-link" href="https://search.google.com/local/reviews?placeid=ChIJr_c6jYZXyhQR5l_rOkK3oko" rel="noopener">Google'daki 119 yorumun hepsi</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="rez" id="rezervasyon" aria-labelledby="b-rez">
+    <div class="sar rez-ic">
+      <figure class="rez-foto">
+        <img src="g/rez-1200.webp" srcset="g/rez-700.webp 700w, g/rez-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 100vw" width="1200" height="1200" alt="Bahçe yolu, gazebo ve göl" loading="lazy" decoding="async">
+      </figure>
+      <div class="rez-form-kap">
+        <h2 id="b-rez">Müsaitlik sorun</h2>
+        <p class="not">Evi ve tarihleri seçin, mesajınız WhatsApp'ta hazır açılsın. Aracı yok, komisyon yok: doğrudan Villa Atroa ile yazışırsınız.</p>
+        <form id="rez-form" novalidate>
+          <fieldset class="ev-sec">
+            <legend>Ev</legend>
+            <label><input type="radio" name="ev" value="" checked><span>Fark etmez</span></label>            <label><input type="radio" name="ev" value="Çınar Gölevi"><span>Çınar Gölevi</span></label>            <label><input type="radio" name="ev" value="Manolya Gölevi"><span>Manolya Gölevi</span></label>            <label><input type="radio" name="ev" value="Söğüt Gölevi"><span>Söğüt Gölevi</span></label>          </fieldset>
+          <div class="tarihler">
+            <label>Giriş<input type="date" name="giris" required></label>
+            <label>Çıkış<input type="date" name="cikis" required></label>
+          </div>
+          <div class="kisi-satir">
+            <span class="etiket" id="l-kisi">Kişi</span>
+            <div class="kisi" role="group" aria-labelledby="l-kisi">
+              <button type="button" data-adim="-1" aria-label="Bir kişi azalt">−</button>
+              <span class="kisi-deger sayi" aria-live="polite">2</span>
+              <button type="button" data-adim="1" aria-label="Bir kişi ekle">+</button>
+            </div>
+            <input type="hidden" name="kisi" value="2">
+          </div>
+          <label class="anahtar"><input type="checkbox" name="pati"><span class="anahtar-kutu" aria-hidden="true"></span><span>Evcil hayvanımla geleceğim</span></label>
+          <p class="form-hata" role="alert" hidden></p>
+          <button class="dugme gonder" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>WhatsApp'tan sor</button>
+          <p class="ya-da">ya da arayın: <a class="sayi" href="tel:+905306622830">0530 662 28 30</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="konum" id="konum" aria-labelledby="b-konum">
+    <div class="sar konum-ic">
+      <div class="konum-metin">
+        <h2 id="b-konum">Konum</h2>
+        <a class="adres" href="https://www.google.com/maps/search/?api=1&amp;query=Villa%20Atroa&amp;query_place_id=ChIJr_c6jYZXyhQR5l_rOkK3oko" rel="noopener">Gölyaka Mah. Gölyaka Sk. No:41<br>16825 Orhangazi / Bursa</a>
+        <ul class="sureler" aria-label="Araçla yaklaşık süreler">
+          <li><span>Orhangazi</span><b class="sayi">20 dk</b></li>
+          <li><span>İznik</span><b class="sayi">35 dk</b></li>
+          <li><span>Bursa merkez</span><b class="sayi">45 dk</b></li>
+          <li><span>İstanbul</span><b>yaklaşık 1,5 saat</b></li>
+        </ul>
+        <p class="yakin">Restoran, market ve tekel bayii yürüme mesafesinde. Çevrede yamaç paraşütü ve kürek sörfü (SUP) yapılıyor.</p>
+        <p class="konum-eylem">
+          <a class="dugme" href="https://www.google.com/maps/dir/?api=1&amp;destination=Villa%20Atroa&amp;destination_place_id=ChIJr_c6jYZXyhQR5l_rOkK3oko" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>Yol tarifi al</a>
+          <a class="metin-link" href="https://www.google.com/maps/search/?api=1&amp;query=Villa%20Atroa&amp;query_place_id=ChIJr_c6jYZXyhQR5l_rOkK3oko" rel="noopener">Google Haritalar'da aç</a>
+        </p>
+      </div>
+      <figure class="harita" aria-label="İznik Gölü haritasında Villa Atroa'nın yeri">
+        <svg viewBox="0 0 1000 520" role="img" aria-labelledby="h-baslik">
+          <title id="h-baslik">İznik Gölü ve Gölyaka'daki Villa Atroa</title>
+          <defs>
+            <pattern id="dalga" width="36" height="14" patternUnits="userSpaceOnUse"><path d="M0 10c6 0 6-4 12-4s6 4 12 4 6-4 12-4" fill="none" stroke="currentColor" stroke-width="1" opacity=".22"/></pattern>
+          </defs>
+          <path class="gol" d="M154.5,205.2 L157.9,251.2 L162.5,270.6 L169.1,289.1 L182.9,313.1 L191.5,321.6 L190.0,322.1 L206.7,334.8 L220.6,336.3 L233.1,340.9 L243.2,340.7 L259.4,330.6 L264.4,330.6 L269.1,327.6 L281.9,328.2 L294.6,323.3 L297.1,324.7 L301.9,319.6 L306.9,318.0 L312.8,310.2 L316.2,315.0 L326.1,317.6 L329.3,319.9 L329.1,322.2 L336.4,327.0 L338.4,325.7 L339.2,327.5 L341.6,326.5 L342.8,328.8 L346.4,328.8 L346.7,333.9 L351.1,336.5 L352.0,342.9 L364.7,361.0 L368.3,364.3 L371.5,363.8 L384.7,378.4 L400.7,389.9 L413.6,390.2 L425.0,398.2 L431.6,398.7 L442.3,394.8 L451.4,399.8 L458.0,398.1 L466.1,402.5 L477.5,398.7 L485.2,405.6 L497.4,408.8 L510.4,409.0 L519.2,412.2 L529.4,410.0 L537.1,405.0 L541.6,406.1 L554.8,415.6 L569.6,412.7 L582.9,419.3 L616.4,415.0 L621.8,419.7 L636.7,424.8 L656.3,420.5 L664.8,415.8 L679.9,423.2 L697.8,418.7 L709.3,420.0 L741.5,404.2 L757.2,412.3 L774.4,415.4 L796.2,406.9 L804.5,400.8 L811.1,401.4 L824.5,386.1 L834.8,389.1 L840.1,387.5 L847.5,390.2 L853.5,395.2 L856.9,394.7 L866.7,385.3 L875.4,381.0 L886.0,380.4 L895.2,363.1 L907.6,356.5 L916.4,335.1 L915.4,330.6 L918.5,327.4 L916.4,325.7 L918.9,325.9 L920.0,322.6 L919.2,319.1 L921.5,316.8 L919.6,316.4 L919.5,314.1 L922.4,313.9 L922.5,311.5 L920.9,312.9 L921.2,311.3 L924.2,310.4 L927.1,301.3 L929.4,300.8 L931.4,286.0 L936.3,284.5 L938.2,278.1 L937.3,263.5 L934.8,252.9 L926.9,244.2 L918.0,244.8 L910.6,242.1 L905.0,249.5 L894.5,252.0 L894.2,255.5 L877.7,253.8 L877.4,252.1 L874.0,252.7 L871.0,249.0 L864.6,251.4 L861.6,247.5 L857.9,247.0 L857.6,243.2 L854.3,241.4 L855.2,234.8 L850.1,230.3 L846.4,230.5 L846.9,227.2 L843.9,224.4 L840.7,223.6 L838.8,225.8 L831.5,217.8 L829.3,217.9 L829.3,212.5 L827.1,207.9 L822.1,204.5 L825.8,196.8 L823.6,188.8 L815.9,183.1 L812.9,185.0 L807.5,183.7 L803.6,178.9 L803.5,176.6 L806.2,175.3 L795.4,170.9 L796.5,168.2 L794.5,166.0 L796.5,165.4 L793.2,162.6 L793.5,158.8 L792.2,156.6 L788.7,157.3 L785.1,151.8 L787.0,147.6 L784.5,146.8 L777.8,138.2 L764.6,131.4 L764.2,128.1 L762.4,130.9 L755.4,126.6 L742.6,124.0 L718.4,129.2 L713.8,133.2 L702.9,137.5 L692.0,146.7 L683.4,148.3 L680.4,152.8 L675.0,151.7 L672.7,153.7 L664.5,154.2 L663.3,157.4 L657.7,159.7 L657.6,155.7 L654.9,160.4 L649.2,163.9 L642.4,161.6 L642.9,158.5 L644.9,159.1 L642.9,157.5 L641.9,158.9 L635.7,153.3 L626.7,151.6 L620.4,154.3 L611.1,163.7 L605.1,160.2 L591.1,157.1 L575.8,156.2 L564.6,150.2 L511.6,150.8 L506.1,146.2 L491.7,143.6 L480.3,135.5 L463.1,132.9 L458.4,126.7 L446.1,118.7 L445.8,120.8 L441.6,119.3 L438.7,121.1 L433.4,117.2 L428.5,118.7 L427.2,117.1 L426.0,119.6 L417.9,121.6 L415.8,125.0 L413.2,122.0 L413.5,123.8 L408.1,122.7 L408.4,120.7 L402.1,116.6 L398.2,117.9 L390.8,114.4 L391.1,112.3 L390.2,114.4 L388.5,113.7 L387.0,110.7 L378.3,112.7 L370.9,108.6 L354.9,107.3 L347.1,105.3 L347.9,104.3 L340.5,104.4 L312.7,97.7 L311.8,99.4 L308.0,98.6 L302.7,94.7 L301.7,96.8 L304.1,97.1 L296.9,97.3 L293.7,99.9 L271.4,98.6 L261.0,102.7 L250.6,112.3 L240.1,115.9 L240.1,118.8 L232.5,123.7 L231.7,130.1 L228.6,131.7 L227.7,137.2 L225.2,140.5 L212.4,143.6 L208.9,148.4 L205.3,147.5 L203.2,150.2 L184.3,154.3 L174.8,162.4 L172.6,162.0 L173.3,163.9 L170.0,165.2 L168.4,167.5 L169.3,169.0 L165.7,169.4 L165.4,172.2 L161.4,173.9 L160.3,181.5 L157.1,182.6 L157.6,189.6 L155.4,192.5 L154.6,201.0 L154.5,205.1 L156.6,204.6 L156.5,205.7 L154.5,205.2 Z"/>
+          <path class="gol-desen" d="M154.5,205.2 L157.9,251.2 L162.5,270.6 L169.1,289.1 L182.9,313.1 L191.5,321.6 L190.0,322.1 L206.7,334.8 L220.6,336.3 L233.1,340.9 L243.2,340.7 L259.4,330.6 L264.4,330.6 L269.1,327.6 L281.9,328.2 L294.6,323.3 L297.1,324.7 L301.9,319.6 L306.9,318.0 L312.8,310.2 L316.2,315.0 L326.1,317.6 L329.3,319.9 L329.1,322.2 L336.4,327.0 L338.4,325.7 L339.2,327.5 L341.6,326.5 L342.8,328.8 L346.4,328.8 L346.7,333.9 L351.1,336.5 L352.0,342.9 L364.7,361.0 L368.3,364.3 L371.5,363.8 L384.7,378.4 L400.7,389.9 L413.6,390.2 L425.0,398.2 L431.6,398.7 L442.3,394.8 L451.4,399.8 L458.0,398.1 L466.1,402.5 L477.5,398.7 L485.2,405.6 L497.4,408.8 L510.4,409.0 L519.2,412.2 L529.4,410.0 L537.1,405.0 L541.6,406.1 L554.8,415.6 L569.6,412.7 L582.9,419.3 L616.4,415.0 L621.8,419.7 L636.7,424.8 L656.3,420.5 L664.8,415.8 L679.9,423.2 L697.8,418.7 L709.3,420.0 L741.5,404.2 L757.2,412.3 L774.4,415.4 L796.2,406.9 L804.5,400.8 L811.1,401.4 L824.5,386.1 L834.8,389.1 L840.1,387.5 L847.5,390.2 L853.5,395.2 L856.9,394.7 L866.7,385.3 L875.4,381.0 L886.0,380.4 L895.2,363.1 L907.6,356.5 L916.4,335.1 L915.4,330.6 L918.5,327.4 L916.4,325.7 L918.9,325.9 L920.0,322.6 L919.2,319.1 L921.5,316.8 L919.6,316.4 L919.5,314.1 L922.4,313.9 L922.5,311.5 L920.9,312.9 L921.2,311.3 L924.2,310.4 L927.1,301.3 L929.4,300.8 L931.4,286.0 L936.3,284.5 L938.2,278.1 L937.3,263.5 L934.8,252.9 L926.9,244.2 L918.0,244.8 L910.6,242.1 L905.0,249.5 L894.5,252.0 L894.2,255.5 L877.7,253.8 L877.4,252.1 L874.0,252.7 L871.0,249.0 L864.6,251.4 L861.6,247.5 L857.9,247.0 L857.6,243.2 L854.3,241.4 L855.2,234.8 L850.1,230.3 L846.4,230.5 L846.9,227.2 L843.9,224.4 L840.7,223.6 L838.8,225.8 L831.5,217.8 L829.3,217.9 L829.3,212.5 L827.1,207.9 L822.1,204.5 L825.8,196.8 L823.6,188.8 L815.9,183.1 L812.9,185.0 L807.5,183.7 L803.6,178.9 L803.5,176.6 L806.2,175.3 L795.4,170.9 L796.5,168.2 L794.5,166.0 L796.5,165.4 L793.2,162.6 L793.5,158.8 L792.2,156.6 L788.7,157.3 L785.1,151.8 L787.0,147.6 L784.5,146.8 L777.8,138.2 L764.6,131.4 L764.2,128.1 L762.4,130.9 L755.4,126.6 L742.6,124.0 L718.4,129.2 L713.8,133.2 L702.9,137.5 L692.0,146.7 L683.4,148.3 L680.4,152.8 L675.0,151.7 L672.7,153.7 L664.5,154.2 L663.3,157.4 L657.7,159.7 L657.6,155.7 L654.9,160.4 L649.2,163.9 L642.4,161.6 L642.9,158.5 L644.9,159.1 L642.9,157.5 L641.9,158.9 L635.7,153.3 L626.7,151.6 L620.4,154.3 L611.1,163.7 L605.1,160.2 L591.1,157.1 L575.8,156.2 L564.6,150.2 L511.6,150.8 L506.1,146.2 L491.7,143.6 L480.3,135.5 L463.1,132.9 L458.4,126.7 L446.1,118.7 L445.8,120.8 L441.6,119.3 L438.7,121.1 L433.4,117.2 L428.5,118.7 L427.2,117.1 L426.0,119.6 L417.9,121.6 L415.8,125.0 L413.2,122.0 L413.5,123.8 L408.1,122.7 L408.4,120.7 L402.1,116.6 L398.2,117.9 L390.8,114.4 L391.1,112.3 L390.2,114.4 L388.5,113.7 L387.0,110.7 L378.3,112.7 L370.9,108.6 L354.9,107.3 L347.1,105.3 L347.9,104.3 L340.5,104.4 L312.7,97.7 L311.8,99.4 L308.0,98.6 L302.7,94.7 L301.7,96.8 L304.1,97.1 L296.9,97.3 L293.7,99.9 L271.4,98.6 L261.0,102.7 L250.6,112.3 L240.1,115.9 L240.1,118.8 L232.5,123.7 L231.7,130.1 L228.6,131.7 L227.7,137.2 L225.2,140.5 L212.4,143.6 L208.9,148.4 L205.3,147.5 L203.2,150.2 L184.3,154.3 L174.8,162.4 L172.6,162.0 L173.3,163.9 L170.0,165.2 L168.4,167.5 L169.3,169.0 L165.7,169.4 L165.4,172.2 L161.4,173.9 L160.3,181.5 L157.1,182.6 L157.6,189.6 L155.4,192.5 L154.6,201.0 L154.5,205.1 L156.6,204.6 L156.5,205.7 L154.5,205.2 Z" fill="url(#dalga)"/>
+          <text class="gol-ad" x="520.0" y="244.0" text-anchor="middle">İznik Gölü</text>
+          <g class="yer"><circle cx="98.1" cy="135.2" r="7"/><text x="114.1" y="121.19999999999999">Orhangazi</text></g>
+          <g class="yer"><circle cx="944.5" cy="297.6" r="7"/><text x="928.5" y="279.6" text-anchor="end">İznik</text></g>
+          <g class="villa-isaret">
+            <circle class="nabiz" cx="208.0" cy="336.5" r="16"/>
+            <circle cx="208.0" cy="336.5" r="12"/>
+            <text x="208.0" y="394.5" text-anchor="middle">Villa Atroa · Gölyaka</text>
+          </g>
+        </svg>
+        <figcaption class="harita-kaynak">Harita verisi © OpenStreetMap katkıcıları</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sosyal" aria-labelledby="b-sosyal">
+    <div class="sar sosyal-ic">
+      <h2 id="b-sosyal">Instagram'da <a href="https://www.instagram.com/villaatroa/" rel="noopener">@villaatroa</a></h2>
+      <ul class="ig-kareler">        <li><a href="https://www.instagram.com/villaatroa/" rel="noopener" aria-label="Instagram'da Villa Atroa"><img src="g/i1-360.webp" width="360" height="450" alt="" loading="lazy" decoding="async"></a></li>        <li><a href="https://www.instagram.com/villaatroa/" rel="noopener" aria-label="Instagram'da Villa Atroa"><img src="g/i2-360.webp" width="360" height="360" alt="" loading="lazy" decoding="async"></a></li>        <li><a href="https://www.instagram.com/villaatroa/" rel="noopener" aria-label="Instagram'da Villa Atroa"><img src="g/i3-360.webp" width="360" height="640" alt="" loading="lazy" decoding="async"></a></li>        <li><a href="https://www.instagram.com/villaatroa/" rel="noopener" aria-label="Instagram'da Villa Atroa"><img src="g/i4-360.webp" width="360" height="640" alt="" loading="lazy" decoding="async"></a></li>      </ul>
+      <p class="sosyal-link"><a class="metin-link" href="https://www.youtube.com/@VillaAtroa" rel="noopener">YouTube'da evlerin tanıtım videoları</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="alt">
+  <div class="sar alt-ic">
+    <div class="alt-marka">
+      <img src="g/amblem-192.webp" width="112" height="112" alt="Villa Atroa by Yamach amblemi" loading="lazy">
+      <p>Şehirden uzak, huzura yakın.</p>
+    </div>
+    <div class="alt-sutun">
+      <h2>İletişim</h2>
+      <p><a href="https://wa.me/905306622830?text=Merhaba%2C%20Villa%20Atroa%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum.">WhatsApp</a></p>
+      <p><a class="sayi" href="tel:+905306622830">0530 662 28 30</a></p>
+    </div>
+    <div class="alt-sutun alt-adres">
+      <h2>Adres</h2>
+      <p>Gölyaka Mah. Gölyaka Sk. No:41<br>16825 Orhangazi / Bursa</p>
+      <p><a class="dugme kucuk alt-dugme" href="https://www.google.com/maps/search/?api=1&amp;query=Villa%20Atroa&amp;query_place_id=ChIJr_c6jYZXyhQR5l_rOkK3oko" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>Haritada aç</a></p>
+    </div>
+    <div class="alt-sutun">
+      <h2>Takip edin</h2>
+      <p><a href="https://www.instagram.com/villaatroa/" rel="noopener">Instagram</a></p>
+      <p><a href="https://www.youtube.com/@VillaAtroa" rel="noopener">YouTube</a></p>
+    </div>
+  </div>
+  <p class="sar kaynak">Fotoğraf ve videolar Villa Atroa'nın Instagram, YouTube ve Google profillerinden, yorumlar Google'dan alındı. Bu sayfa bir taslaktır, hazırlayan Berat Yıldırım.</p>
+</footer>
+
+<nav class="cubuk" aria-label="Hızlı iletişim">
+  <a class="dugme" href="https://wa.me/905306622830?text=Merhaba%2C%20Villa%20Atroa%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>WhatsApp</a>
+  <a class="dugme ikincil" href="tel:+905306622830"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ara</a>
+</nav>
+
+<dialog class="isik" id="isik" aria-label="Fotoğraf görüntüleyici">
+  <div class="isik-ust">
+    <span class="isik-sayac sayi" aria-live="polite"></span>
+    <button class="isik-kapat" type="button" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <button class="isik-ok onceki" type="button" aria-label="Önceki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="isik-ok sonraki" type="button" aria-label="Sonraki fotoğraf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+
+<script>(() => {
+  const kok = document.documentElement;
+  const yakala = kok.classList.contains("yakala");
+  const azHareket = matchMedia("(prefers-reduced-motion: reduce)");
+  const tel = matchMedia("(max-width: 899px)");
+  const $ = (s, k = document) => k.querySelector(s);
+  const $$ = (s, k = document) => [...k.querySelectorAll(s)];
+  const sinirla = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const wa = document.body.dataset.wa;
+
+  /* üst menü: kapak geçince dolu zemin */
+  const ust = $("#ust");
+  const kapak = $(".kapak");
+  const ustGuncelle = () => ust.classList.toggle("kaydi", scrollY > 24);
+  addEventListener("scroll", ustGuncelle, { passive: true });
+  ustGuncelle();
+
+  /* mobil menü */
+  const menu = $("#menu");
+  const menuDugme = $(".menu-dugme");
+  const menuAc = (ac) => {
+    menu.hidden = !ac;
+    document.body.classList.toggle("menu-acik", ac);
+    menuDugme.setAttribute("aria-expanded", String(ac));
+    $(".menu-yazi").textContent = ac ? "Kapat" : "Menü";
+    if (ac) $("a", menu).focus();
+  };
+  menuDugme.addEventListener("click", () => menuAc(menu.hidden));
+  $$("a", menu).forEach((a) => a.addEventListener("click", () => menuAc(false)));
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.hidden) { menuAc(false); menuDugme.focus(); } });
+
+  /* telefonda sabit çubuk: kapak ekrandan çıkınca */
+  const cubuk = $(".cubuk");
+  new IntersectionObserver(([g]) => cubuk.classList.toggle("acik", !g.isIntersecting), { threshold: 0.05 }).observe(kapak);
+
+  /* kapak videosu: sayfa yüklendikten sonra, veri tasarrufu ve hareket azaltma açık değilse */
+  const video = $(".kapak-video");
+  const tasarruf = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ""));
+  const videoBaslat = () => {
+    if (yakala || azHareket.matches || tasarruf) return;
+    video.src = tel.matches ? video.dataset.tel : video.dataset.masa;
+    video.addEventListener("playing", () => video.classList.add("oynuyor"), { once: true });
+    video.play().catch(() => {});
+    new IntersectionObserver(([g]) => { g.isIntersecting ? video.play().catch(() => {}) : video.pause(); }).observe(kapak);
+  };
+  if (document.readyState === "complete") setTimeout(videoBaslat, 600);
+  else addEventListener("load", () => setTimeout(videoBaslat, 600));
+
+  /* gölde bir gün: bölüm ekranda durur, her fotoğraf bir öncekinin üstüne alttan açılır */
+  const gun = $(".gun");
+  const bolumler = $$(".gun-bolum", gun);
+  const fotolar = bolumler.map((b) => $(".gun-foto", b));
+  const n = bolumler.length;
+  let canli = false, acik = -1;
+  const cubukKap = document.createElement("div");
+  cubukKap.className = "gun-cubuk";
+  cubukKap.setAttribute("aria-hidden", "true");
+  bolumler.forEach(() => cubukKap.append(document.createElement("span")));
+  const cizgiler = $$("span", cubukKap);
+  const ciz = () => {
+    if (!canli) return;
+    const r = gun.getBoundingClientRect();
+    const yol = gun.offsetHeight - innerHeight;
+    const p = sinirla(-r.top / yol);
+    const pay = 1 / n;
+    let k = 0;
+    fotolar.forEach((f, i) => {
+      const u = i === 0 ? 1 : sinirla((p - (i - 0.3) * pay) / (0.45 * pay));
+      const e = 1 - Math.pow(1 - u, 3);
+      f.style.setProperty("--c", `${((1 - e) * 100).toFixed(2)}%`);
+      f.style.setProperty("--z", (1.06 - 0.06 * e).toFixed(4));
+      if (u >= 0.5) k = i;
+      cizgiler[i].style.setProperty("--d", sinirla((p - i * pay) / pay).toFixed(3));
+    });
+    if (k !== acik) {
+      acik = k;
+      bolumler.forEach((b, i) => b.classList.toggle("acik", i === k));
+    }
+  };
+  const gunKur = () => {
+    const olmali = !yakala && !azHareket.matches && innerHeight >= 560;
+    if (olmali === canli) return;
+    canli = olmali;
+    gun.classList.toggle("canli", canli);
+    if (canli) {
+      gun.style.setProperty("--tut", String(n * 0.75 + 1));
+      $(".gun-sahne-kap", gun).append(cubukKap);
+      $(".gun-sahne-kap", gun).style.position = "relative";
+      acik = -1;
+      ciz();
+    } else {
+      cubukKap.remove();
+      fotolar.forEach((f) => { f.style.removeProperty("--c"); f.style.removeProperty("--z"); });
+      bolumler.forEach((b) => b.classList.remove("acik"));
+    }
+  };
+  let kare = 0;
+  addEventListener("scroll", () => { if (canli && !kare) kare = requestAnimationFrame(() => { kare = 0; ciz(); }); }, { passive: true });
+  let zaman = 0;
+  addEventListener("resize", () => { clearTimeout(zaman); zaman = setTimeout(() => { gunKur(); ciz(); }, 150); });
+  azHareket.addEventListener("change", gunKur);
+  gunKur();
+
+  /* ışık kutusu */
+  const setler = {};
+  $$("[data-set]").forEach((d) => {
+    const img = $("img", d);
+    (setler[d.dataset.set] = setler[d.dataset.set] || [])[+d.dataset.i] = { src: img.getAttribute("src"), srcset: img.srcset, alt: img.alt };
+  });
+  const isik = $("#isik");
+  const resim = document.createElement("img");
+  resim.className = "isik-resim";
+  resim.decoding = "async";
+  let resimEklendi = false;
+  const sayac = $(".isik-sayac", isik);
+  let set = [], sira = 0, donus = null;
+  const goster = (i) => {
+    sira = (i + set.length) % set.length;
+    const o = set[sira];
+    if (!resimEklendi) { $(".isik-ust", isik).after(resim); resimEklendi = true; }
+    resim.src = o.src; resim.srcset = o.srcset; resim.sizes = "100vw"; resim.alt = o.alt;
+    sayac.textContent = `${sira + 1} / ${set.length}`;
+    const sonraki = set[(sira + 1) % set.length];
+    const on = new Image(); on.srcset = sonraki.srcset; on.sizes = "100vw";
+  };
+  $$("[data-set]").forEach((d) => d.addEventListener("click", () => {
+    set = setler[d.dataset.set]; donus = d;
+    goster(+d.dataset.i || 0);
+    isik.showModal();
+  }));
+  $(".isik-kapat", isik).addEventListener("click", () => isik.close());
+  $(".isik-ok.onceki", isik).addEventListener("click", () => goster(sira - 1));
+  $(".isik-ok.sonraki", isik).addEventListener("click", () => goster(sira + 1));
+  isik.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") goster(sira + 1);
+    if (e.key === "ArrowLeft") goster(sira - 1);
+  });
+  isik.addEventListener("close", () => donus && donus.focus());
+  isik.addEventListener("click", (e) => { if (e.target === isik) isik.close(); });
+  let dokunX = null;
+  isik.addEventListener("touchstart", (e) => { dokunX = e.touches[0].clientX; }, { passive: true });
+  isik.addEventListener("touchend", (e) => {
+    if (dokunX === null) return;
+    const fark = e.changedTouches[0].clientX - dokunX;
+    if (Math.abs(fark) > 40) goster(sira + (fark < 0 ? 1 : -1));
+    dokunX = null;
+  });
+
+  /* kaydırmalı şeritler (giriş, ev kartları, galeri): oklar, noktalar, sayaç, küçük resimler */
+  $$("[data-serit]").forEach((s) => {
+    const iz = $(".serit-iz", s);
+    const kareler = $$(".serit-kare", iz);
+    const geri = $(".ok.onceki", s), ileri = $(".ok.sonraki", s);
+    const donen = s.hasAttribute("data-donen");
+    const sayac = $(".serit-sayac", s);
+    const noktaKap = $(".serit-noktalar", s);
+    const noktalar = noktaKap ? kareler.map(() => noktaKap.appendChild(document.createElement("span"))) : [];
+    const kucukler = $$(".kucuk-resim", s);
+    const kucukKap = $(".kucukler", s);
+    const iki = (v) => String(v).padStart(2, "0");
+    let simdi = -1;
+    const git = (i) => {
+      const n = kareler.length;
+      i = donen ? (i + n) % n : sinirla(i, 0, n - 1);
+      iz.scrollTo({ left: i * iz.clientWidth, behavior: azHareket.matches ? "auto" : "smooth" });
+    };
+    const guncelle = () => {
+      const i = Math.round(iz.scrollLeft / Math.max(1, iz.clientWidth));
+      if (i === simdi) return;
+      simdi = i;
+      noktalar.forEach((d, k) => d.classList.toggle("acik", k === i));
+      if (sayac) sayac.textContent = `${iki(i + 1)} / ${iki(kareler.length)}`;
+      if (!donen) {
+        geri.setAttribute("aria-disabled", String(i === 0));
+        ileri.setAttribute("aria-disabled", String(i === kareler.length - 1));
+      }
+      kucukler.forEach((k, j) => {
+        k.classList.toggle("acik", j === i);
+        k.setAttribute("aria-current", j === i ? "true" : "false");
+      });
+      const ak = kucukler[i];
+      if (ak && kucukKap) kucukKap.scrollTo({ left: ak.offsetLeft - (kucukKap.clientWidth - ak.offsetWidth) / 2, behavior: "smooth" });
+    };
+    geri.addEventListener("click", () => git(simdi - 1));
+    ileri.addEventListener("click", () => git(simdi + 1));
+    kucukler.forEach((k) => k.addEventListener("click", () => git(+k.dataset.git)));
+    iz.addEventListener("scroll", () => requestAnimationFrame(guncelle), { passive: true });
+    iz.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { e.preventDefault(); git(simdi + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); git(simdi - 1); }
+    });
+    addEventListener("resize", () => { simdi = -1; guncelle(); });
+    guncelle();
+  });
+
+  /* yorumlar: devamı ve telefondaki kaydırma */
+  $$(".devam-dugme").forEach((d) => d.addEventListener("click", () => {
+    const y = d.closest(".yorum");
+    const ac = !y.classList.contains("acik");
+    y.classList.toggle("acik", ac);
+    d.setAttribute("aria-expanded", String(ac));
+    d.textContent = ac ? "Kısalt" : "Devamını oku";
+  }));
+  const liste = $(".yorum-liste");
+  const kartlar = $$(".yorum", liste);
+  const ySayac = $(".yorum-sayac");
+  const kartaGit = (yon) => {
+    const g = kartlar[0].getBoundingClientRect().width + 14;
+    liste.scrollBy({ left: yon * g, behavior: azHareket.matches ? "auto" : "smooth" });
+  };
+  $(".yorum-kontrol .onceki").addEventListener("click", () => kartaGit(-1));
+  $(".yorum-kontrol .sonraki").addEventListener("click", () => kartaGit(1));
+  liste.addEventListener("scroll", () => {
+    const g = kartlar[0].getBoundingClientRect().width + 14;
+    ySayac.textContent = `${Math.min(kartlar.length, Math.round(liste.scrollLeft / g) + 1)} / ${kartlar.length}`;
+  }, { passive: true });
+
+  /* rezervasyon: seçimler WhatsApp'ta hazır mesaj olur */
+  const form = $("#rez-form");
+  const giris = form.elements.giris, cikis = form.elements.cikis;
+  const kisiDeger = $(".kisi-deger", form), kisiGizli = form.elements.kisi;
+  const hata = $(".form-hata", form);
+  const bugun = new Date(); bugun.setMinutes(bugun.getMinutes() - bugun.getTimezoneOffset());
+  giris.min = cikis.min = bugun.toISOString().slice(0, 10);
+  giris.addEventListener("change", () => {
+    if (!giris.value) return;
+    const s = new Date(giris.value); s.setDate(s.getDate() + 1);
+    cikis.min = s.toISOString().slice(0, 10);
+    if (!cikis.value || cikis.value <= giris.value) cikis.value = cikis.min;
+  });
+  $$(".kisi button", form).forEach((b) => b.addEventListener("click", () => {
+    const v = sinirla(+kisiGizli.value + +b.dataset.adim, 1, 15);
+    kisiGizli.value = v; kisiDeger.textContent = v;
+  }));
+  const ay = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+  const tarihYaz = (v) => { const [y, a, g] = v.split("-"); return `${+g} ${ay[+a - 1]}`; };
+  const waAc = ({ ev, gir, cik, kisi, pati }) => {
+    let m = `Merhaba, Villa Atroa${ev ? `'da ${ev}` : ""} için`;
+    if (gir && cik && cik > gir) {
+      const gece = Math.round((new Date(cik) - new Date(gir)) / 864e5);
+      m += ` ${tarihYaz(gir)} - ${tarihYaz(cik)} arası (${gece} gece), ${kisi} kişi`;
+    } else {
+      m += ` ${kisi} kişi`;
+    }
+    m += " müsaitlik sormak istiyorum.";
+    if (pati) m += " Evcil hayvanımla geleceğim.";
+    location.href = `https://wa.me/${wa}?text=${encodeURIComponent(m)}`;
+  };
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    hata.hidden = true;
+    if (giris.value && cikis.value && cikis.value <= giris.value) {
+      hata.textContent = "Çıkış tarihi girişten sonra olmalı.";
+      hata.hidden = false;
+      cikis.focus();
+      return;
+    }
+    waAc({ ev: form.elements.ev.value, gir: giris.value, cik: cikis.value, kisi: kisiGizli.value, pati: form.elements.pati.checked });
+  });
+
+  /* kapaktaki hızlı rezervasyon çubuğu (masaüstü) */
+  const hizli = $("#hizli-form");
+  const hGir = hizli.elements.giris, hCik = hizli.elements.cikis;
+  hGir.min = hCik.min = giris.min;
+  hGir.addEventListener("change", () => {
+    if (!hGir.value) return;
+    const s = new Date(hGir.value); s.setDate(s.getDate() + 1);
+    hCik.min = s.toISOString().slice(0, 10);
+    if (!hCik.value || hCik.value <= hGir.value) hCik.value = hCik.min;
+  });
+  hizli.addEventListener("submit", (e) => {
+    e.preventDefault();
+    waAc({ ev: hizli.elements.ev.value, gir: hGir.value, cik: hCik.value, kisi: hizli.elements.kisi.value, pati: false });
+  });
+})();
+</script>
+</body>
+</html>
